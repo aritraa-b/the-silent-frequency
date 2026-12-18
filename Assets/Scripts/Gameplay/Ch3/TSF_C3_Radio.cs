@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using TSF.Audio;
 using UnityEngine;
+using UnityEngine.AI;
 using UnityEngine.InputSystem;
 
 namespace TSF.Gameplay
@@ -28,6 +29,10 @@ namespace TSF.Gameplay
         private float _nextHiss = 2f;
         private readonly List<string> _pending = new List<string>();
         private GUIStyle _style, _small;
+        private NavMeshPath _path;
+        private float _routeAt = -1f, _routeLen;
+        private Vector3 _routeAim;
+        private bool _routeOk;
         private float _hintUntil;
 
         public void Configure(AudioClip loop, AudioClip click) { staticLoop = loop; clickClip = click; }
@@ -56,7 +61,7 @@ namespace TSF.Gameplay
         public static void SetGuide(Transform target, string label)
         {
             if (Instance == null) return;
-            Instance._guide = target; Instance._guideLabel = label ?? "";
+            Instance._guide = target; Instance._guideLabel = label ?? ""; Instance._routeAt = -1f;
         }
 
         public void SetOn(bool on)
@@ -89,6 +94,8 @@ namespace TSF.Gameplay
             var vo = TSF_VoiceOver.Instance;
             bool speaking = vo != null && vo.IsSpeaking;
             _static.volume = Mathf.MoveTowards(_static.volume, _on ? (speaking ? 0.035f : 0.07f) : 0f, Time.deltaTime * 0.5f);
+
+            if (_on && _guide != null && _player != null && Time.unscaledTime >= _routeAt) { _routeAt = Time.unscaledTime + 0.4f; Route(); }
 
             // the noise the set makes, as the creatures hear it
             if (_player == null || (!_on && !speaking)) return;
@@ -127,8 +134,11 @@ namespace TSF.Gameplay
             if (cam == null) return;
             Vector3 to = _guide.position - _player.position;
             float dist = new Vector2(to.x, to.z).magnitude;
+            // follow the walkable route (round corners, through doorways, down stairs) instead of a line through the walls (Update)
+            Vector3 aim = to;
+            if (_routeOk) { aim = _routeAim - _player.position; dist = _routeLen; }
             Vector3 f = cam.transform.forward; f.y = 0f;
-            float a = Vector3.SignedAngle(f, new Vector3(to.x, 0f, to.z), Vector3.up);
+            float a = Vector3.SignedAngle(f, new Vector3(aim.x, 0f, aim.z), Vector3.up);
             float x = Screen.width * 0.5f + Mathf.Clamp(a / 90f, -1f, 1f) * Screen.width * 0.3f;
             float flick = 0.55f + 0.35f * Mathf.PerlinNoise(Time.time * 3f, 0.3f);
             float w = TSF_UIStyle.Px(260), y = TSF_UIStyle.Px(24);
@@ -138,6 +148,31 @@ namespace TSF.Gameplay
             string arrow = Mathf.Abs(a) > 90f ? (a > 0f ? "  >>" : "<<  ") : "";
             GUI.Label(new Rect(x - w * 0.5f, y + px * 1.1f, w, px * 1.4f), arrow + _guideLabel + "  " + Mathf.RoundToInt(dist) + " m" + (Mathf.Abs(to.y) > 3f ? (to.y < 0f ? "  (below)" : "  (above)") : ""), _style);
             GUI.color = c;
+        }
+
+        /// <summary>The NavMesh route from Elias to the guide target: aim at the first corner a few metres ahead, and
+        /// show the route's length. Falls back to the straight line when either end is off the NavMesh.</summary>
+        private void Route()
+        {
+            _routeOk = false;
+            if (_guide == null || _player == null) return;
+            if (!NavMesh.SamplePosition(_player.position, out NavMeshHit from, 2.5f, NavMesh.AllAreas)) return;
+            // look for floor just under the target first (a breaker on a wall is nearer the slab above it than you'd think)
+            if (!NavMesh.SamplePosition(_guide.position + Vector3.down * 1.2f, out NavMeshHit to, 1.6f, NavMesh.AllAreas)
+                && !NavMesh.SamplePosition(_guide.position, out to, 4f, NavMesh.AllAreas)) return;
+            if (_path == null) _path = new NavMeshPath();
+            if (!NavMesh.CalculatePath(from.position, to.position, NavMesh.AllAreas, _path) || _path.status != NavMeshPathStatus.PathComplete) return;
+            Vector3[] c = _path.corners;
+            if (c.Length < 2) return;
+            float len = 0f;
+            for (int i = 1; i < c.Length; i++) len += Vector3.Distance(c[i - 1], c[i]);
+            Vector3 aim = c[c.Length - 1];
+            for (int i = 1; i < c.Length; i++)
+            {
+                Vector3 d = c[i] - _player.position; d.y = 0f;
+                if (d.magnitude > 2.5f) { aim = c[i]; break; }
+            }
+            _routeAim = aim; _routeLen = len; _routeOk = true;
         }
     }
 }

@@ -355,6 +355,27 @@ namespace TSF.Editor
             EditorUtility.SetDirty(profile); AssetDatabase.SaveAssets();
             var vol = new GameObject("TSF_C3_NightGrade").AddComponent<Volume>();
             vol.isGlobal = true; vol.priority = 10f; vol.sharedProfile = profile;
+
+            // the bunker grade (Dec 18 2026): underground the night grade left the rooms unreadable; inside the bunker the
+            // exposure comes up and the contrast eases, faded by TSF_C3_BunkerGrade as the camera goes in and out
+            string bunkerPath = MatDir + "/TSF_C3_BunkerGrade.asset";
+            AssetDatabase.DeleteAsset(bunkerPath);
+            var bp = ScriptableObject.CreateInstance<VolumeProfile>();
+            AssetDatabase.CreateAsset(bp, bunkerPath);
+            var bca = bp.Add<ColorAdjustments>(true);
+            bca.postExposure.Override(0.9f); bca.contrast.Override(0f); bca.saturation.Override(-12f); bca.colorFilter.Override(new Color(1f, 0.97f, 0.94f));
+            var bwb = bp.Add<WhiteBalance>(true); bwb.temperature.Override(0f);
+            var bvig = bp.Add<Vignette>(true); bvig.intensity.Override(0.22f); bvig.smoothness.Override(0.45f);
+            foreach (var comp in bp.components) AssetDatabase.AddObjectToAsset(comp, bp);
+            EditorUtility.SetDirty(bp); AssetDatabase.SaveAssets();
+            var bvol = new GameObject("TSF_C3_BunkerGrade").AddComponent<Volume>();
+            bvol.isGlobal = true; bvol.priority = 20f; bvol.sharedProfile = bp; bvol.weight = 0f;
+            bvol.gameObject.AddComponent<TSF.Gameplay.TSF_C3_BunkerGrade>()
+                .Configure(new[]
+                {
+                    new Bounds(new Vector3(-6f, -10.5f, -215.5f), new Vector3(50f, 13f, 79f)),       // corridor, comms, Archive, branch, stairs
+                    new Bounds(new Vector3(-34f, -13.5f, -263f), new Vector3(26f, 7f, 22f)),          // the pump hall
+                }, 4f);
             Debug.Log("[TSF C3] Blizzard: snow column, wind beds, gust cycle (gusts hide noise), no lightning, cold night grade.");
         }
     }

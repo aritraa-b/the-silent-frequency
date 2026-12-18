@@ -82,7 +82,12 @@ namespace TSF.Editor
                 AssetDatabase.LoadAssetAtPath<Font>(Fonts + "FiraSans-Regular.ttf"));
             TSF_U5i_VoiceBuilder.AddToOpenScene();      // rebuilds the voice bank from TSF_VoiceLines.json (Chapter 3's lines included)
 
-            GetOrAdd<TSF_Flashlight>(look.CameraTransform.gameObject);
+            {
+                // Chapter 3's torch is stronger than the default (3.5 / 14 m): the bunker is lit only by emergency lamps
+                var torch = new SerializedObject(GetOrAdd<TSF_Flashlight>(look.CameraTransform.gameObject));
+                torch.FindProperty("intensity").floatValue = 5.5f; torch.FindProperty("range").floatValue = 20f;
+                torch.ApplyModifiedPropertiesWithoutUndo();
+            }
             GetOrAdd<TSF_C3_Battery>(look.CameraTransform.gameObject);
             TSF_H2_HybridCameraBuilder.AddToOpenScene();
             TSF_U5e_PlayerFeelBuilder.AddFootsteps(motor);
@@ -328,10 +333,13 @@ namespace TSF.Editor
                 bool alongZ = c.size.z >= c.size.x;
                 float len = alongZ ? c.size.z : c.size.x;
                 int n = Mathf.Max(1, Mathf.RoundToInt(len / spacing));
+                // the pump hall is 20 m deep: two rows of fittings (one left most of it in the dark)
+                float[] rowOffsets = room == "PumpHall" ? new[] { -5f, 5f } : new[] { 0f };
+                foreach (float rowOff in rowOffsets)
                 for (int k = 0; k < n; k++)
                 {
                     float t = (k + 0.5f) / n;
-                    Vector3 p = alongZ ? new Vector3(c.center.x, c.min.y - 0.12f, Mathf.Lerp(c.min.z, c.max.z, t)) : new Vector3(Mathf.Lerp(c.min.x, c.max.x, t), c.min.y - 0.12f, c.center.z);
+                    Vector3 p = alongZ ? new Vector3(c.center.x + rowOff, c.min.y - 0.12f, Mathf.Lerp(c.min.z, c.max.z, t)) : new Vector3(Mathf.Lerp(c.min.x, c.max.x, t), c.min.y - 0.12f, c.center.z + rowOff);
                     if (room == "Stair") p.y = Mathf.Lerp(c.max.y, c.min.y, t) - 0.3f;
                     int breaker = room == "Corridor" && t > 0.5f ? 1 : roomBreaker;                       // the corridor's north half is on the Archive breaker
                     Box(bunker, room + "_Fitting", p + Vector3.up * 0.05f, new Vector3(alongZ ? 0.25f : 1.1f, 0.1f, alongZ ? 1.1f : 0.25f), housing, false);
@@ -340,17 +348,34 @@ namespace TSF.Editor
                     WorkLights[breaker].Add(w);
                     tube.GetComponent<Renderer>().enabled = false;
                     var tl = tube.AddComponent<TSF_C3_LampTube>(); tl.Configure(w);
-                    // an emergency lamp at every fitting (was every other one at 1.5 / 8 m: too dark to read the rooms; Dec 18 2026)
+                    // an emergency lamp at every fitting (raised twice on Dec 18 2026: 1.5 / 8 m, then 3.2 / 11 m, were still too dark to find the way)
                     {
-                        Light r = PointLight(bunker, room + "_Emergency_" + k, p + Vector3.down * 0.25f + (alongZ ? Vector3.right : Vector3.forward) * 0.4f, new Color(1f, 0.26f, 0.16f), 3.2f, 11f);
+                        Light r = PointLight(bunker, room + "_Emergency_" + k, p + Vector3.down * 0.25f + (alongZ ? Vector3.right : Vector3.forward) * 0.4f, new Color(1f, 0.32f, 0.2f), 6f, 12f);
                         Box(bunker, room + "_RedBulb", r.transform.position + Vector3.up * 0.15f, Vector3.one * 0.12f, redGlow, false);
                         RedLights[breaker].Add(r);
                         // a soft amber fill under it, so walls and furniture read in the dark (off with the breaker, like the red)
-                        Light fill = PointLight(bunker, room + "_EmergencyFill_" + k, p + Vector3.down * 1.4f, new Color(1f, 0.58f, 0.38f), 1.1f, 9f);
+                        Light fill = PointLight(bunker, room + "_EmergencyFill_" + k, p + Vector3.down * 1.4f, new Color(1f, 0.62f, 0.42f), 2.8f, 10f);
                         RedLights[breaker].Add(fill);
                     }
                 }
             }
+            // ---- a lamp over each side doorway: amber while that section's breaker is off, green once it is on ----
+            (Vector3 pos, int brk)[] doorLamps =
+            {
+                (new Vector3(2.1f, -5.25f, -189f), 0),      // communications (west wall)
+                (new Vector3(-2.1f, -5.25f, -214f), 1),     // the Archive (east wall)
+                (new Vector3(-2.1f, -5.0f, -235f), 2),      // the branch to the pump hall stairs (east wall)
+                (new Vector3(-28f, -5.0f, -236.5f), 2),     // the top of the pump hall stairs
+            };
+            foreach (var (pos, brk) in doorLamps)
+            {
+                var amber = PointLight(bunker, "DoorLamp_Off_" + brk, pos, new Color(1f, 0.55f, 0.12f), 4f, 7f);
+                Box(bunker, "DoorBulb", pos + Vector3.up * 0.12f, new Vector3(0.22f, 0.14f, 0.22f), sodium, false);
+                RedLights[brk].Add(amber);
+                var green = PointLight(bunker, "DoorLamp_On_" + brk, pos, new Color(0.35f, 1f, 0.45f), 3f, 7f);
+                WorkLights[brk].Add(green);
+            }
+
             // the blast door's warning lamp
             Vector3 bd = Mark("MARK_BlastDoor");
             var warn = PointLight(root, "BlastDoorWarning", bd + Vector3.up * 1.2f + Vector3.forward * 1.2f, new Color(1f, 0.35f, 0.08f), 4f, 12f);
@@ -485,9 +510,13 @@ namespace TSF.Editor
                 if (InteractLayer >= 0) go.layer = InteractLayer;
                 var tc = go.AddComponent<BoxCollider>(); tc.isTrigger = true; tc.size = new Vector3(0.8f, 1f, 0.5f);
                 var br = go.AddComponent<TSF_C3_Breaker>();
+                // a bright amber beacon on the box until it is thrown (seen from the doorway), green once it is on
+                RedLights[i].Add(PointLight(go.transform, "BreakerGlow", c + normal * 0.6f + Vector3.up * 0.5f, new Color(1f, 0.5f, 0.1f), 3.5f, 6f));
+                WorkLights[i].Add(PointLight(go.transform, "BreakerGlowOn", c + normal * 0.6f + Vector3.up * 0.5f, new Color(0.35f, 1f, 0.45f), 1.1f, 4f));
+                Box(root, "BreakerBeacon_" + i, c + face * new Vector3(0f, 0.55f, 0.08f), new Vector3(0.16f, 0.16f, 0.16f), AssetDatabase.LoadAssetAtPath<Material>(MatDir + "/TSF_C3_Sodium.mat"), false, face);
                 br.Configure(i, sections[i], WorkLights[i].ToArray(), RedLights[i].ToArray(), lamp.GetComponent<Renderer>(), lampOn, lever, Snd("TSF_C3_Breaker.wav"), Snd("TSF_C3_PowerHum.wav", true));
                 br.ConfigureSound(false, TSF.Audio.TSF_SoundCategory.Object, 0f, 0f);
-                PointLight(go.transform, "BreakerGlow", c + normal * 0.6f, new Color(1f, 0.2f, 0.1f), 0.5f, 2.2f);
+                
                 EditorUtility.SetDirty(br);
             }
 

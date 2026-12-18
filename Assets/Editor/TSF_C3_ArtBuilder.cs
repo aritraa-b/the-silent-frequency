@@ -441,6 +441,21 @@ namespace TSF.Editor
             Plate(c, "Stencil_Pump", new Vector3(-2.3f, wy, -231.9f), Vector3.right, 1.6f, 0.4f, SignMat("TSF_C3_Stencil_PUMPHALL"));
             Plate(c, "Stencil_Transmitter", new Vector3(2.3f, wy, -251.5f), Vector3.left, 1.6f, 0.4f, SignMat("TSF_C3_Stencil_TRANSMITTER"));
             Plate(c, "Stencil_Transmitter2", new Vector3(-2.3f, wy, -251.5f), Vector3.right, 1.6f, 0.4f, SignMat("TSF_C3_Stencil_TRANSMITTER"));
+            // the way to the breakers (Dec 18 2026: players got lost in the dark): yellow signs under the stencils, a sign at
+            // the top of the pump hall stairs, and an emergency plan of the bunker on the wall at the foot of the ramp
+            float by = -6.8f;
+            Plate(c, "Sign_Breaker1", new Vector3(2.3f, by, -186.9f), Vector3.left, 1.6f, 0.6f, SignMat("TSF_C3_Sign_Breaker1"));
+            Plate(c, "Sign_Breaker2", new Vector3(-2.3f, by, -211.9f), Vector3.right, 1.6f, 0.6f, SignMat("TSF_C3_Sign_Breaker2"));
+            Plate(c, "Sign_Breaker3", new Vector3(-2.3f, by, -231.9f), Vector3.right, 1.6f, 0.6f, SignMat("TSF_C3_Sign_Breaker3"));
+            Plate(c, "Sign_Breaker3_Stairs", new Vector3(-29.8f, -6.4f, -235f), Vector3.right, 1.6f, 0.6f, SignMat("TSF_C3_Sign_Breaker3b"));
+            Plate(c, "BunkerMap", new Vector3(2.3f, -6.2f, -179.6f), Vector3.left, 2.4f, 1.6f, SignMat("TSF_C3_BunkerMap"));
+            Trim(c, "BunkerMapFrame", new Vector3(2.31f, -6.2f, -179.6f), new Vector3(0.03f, 1.75f, 2.55f), plate);
+            {
+                var ml = new GameObject("BunkerMapLamp").AddComponent<Light>();
+                ml.transform.SetParent(c, false); ml.transform.position = new Vector3(1.2f, -5.0f, -179.6f);
+                ml.type = LightType.Point; ml.color = new Color(1f, 0.86f, 0.66f); ml.intensity = 2.2f; ml.range = 4f; ml.shadows = LightShadows.None;
+                Trim(c, "BunkerMapLampHood", new Vector3(2.2f, -5.25f, -179.6f), new Vector3(0.35f, 0.08f, 0.6f), plate);
+            }
 
             // ---- the comms room: radio racks on the south wall, sets on the console, chairs, a desk ----
             {

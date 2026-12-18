@@ -174,7 +174,7 @@ namespace TSF.Gameplay
                 if (d < bestD) { bestD = d; best = b.transform; }
             }
             var hud = FindAnyObjectByType<TSF_GameHud>();
-            if (hud != null) hud.Objective = "Restore the power: three breakers (communications, the Archive, the pump hall). " + TSF_C3_Breaker.OnCount + " of 3 on.";
+            if (hud != null) hud.Objective = "Restore the power: throw three breakers. Follow the yellow BREAKER signs (a plan of the bunker hangs by the ramp). " + TSF_C3_Breaker.OnCount + " of 3 on.";
             TSF_C3_Radio.SetGuide(best, "BREAKER");
         }
 

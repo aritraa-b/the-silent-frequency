@@ -409,6 +409,8 @@ namespace TSF.Editor
                 ("C3_Hut", new Vector3(24.5f, 2f, -43.5f), new Vector3(20f, 1.4f, -52f)),
                 ("C3_Comms", new Vector3(3.6f, -6.3f, -183.2f), new Vector3(14f, -7.2f, -192f)),
                 ("C3_Archive", new Vector3(-3.3f, -6.2f, -207.2f), new Vector3(-15f, -7.2f, -217f)),
+                ("C3_BunkerMap", new Vector3(-1.2f, -6.3f, -179.6f), new Vector3(2.3f, -6.3f, -179.6f)),
+                ("C3_BreakerSigns", new Vector3(-1.6f, -6.4f, -182f), new Vector3(2.3f, -6.6f, -189f)),
                 ("C3_HallOutside", new Vector3(-38f, 21f, -338f), new Vector3(0f, 7f, -275f)),
                 ("C3_Overview", B(-80f, -20f, 70f), B(0f, 130f, 0f)),
             };
