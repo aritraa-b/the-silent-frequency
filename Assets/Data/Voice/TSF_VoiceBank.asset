@@ -1,0 +1,440 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 461f49f27983d433ba9e191e11c7bb26, type: 3}
+  m_Name: TSF_VoiceBank
+  m_EditorClassIdentifier: TSF.Audio::TSF.Audio.TSF_VoiceBank
+  lines:
+  - id: brief_1
+    key: Unit three, this is County Dispatch. Do you copy?
+    speaker: DISPATCH
+    subtitle: Unit three, this is County Dispatch. Do you copy?
+    clip: {fileID: 8300000, guid: 49b0aee40f0da4bb594cf3078eedc3ce, type: 3}
+  - id: brief_2
+    key: Radio Station Nine went dark six days ago. No calls, no signal. The relief crew never came back down.
+    speaker: DISPATCH
+    subtitle: Radio Station Nine went dark six days ago. No calls, no signal. The relief crew never came back down.
+    clip: {fileID: 8300000, guid: c142a50de851648c4811fb8314ead956, type: 3}
+  - id: brief_3
+    key: Get inside, get the power back on, and tune that radio console. Whatever they recorded should tell you what happened.
+    speaker: DISPATCH
+    subtitle: Get inside, get the power back on, and tune that radio console. Whatever they recorded should tell you what happened.
+    clip: {fileID: 8300000, guid: a87c8ab0a0e9c4d78ba38ed4c489dbe6, type: 3}
+  - id: brief_4
+    key: Their logs mention a transmitter sequence. If you find it, send it. Then get out of there.
+    speaker: DISPATCH
+    subtitle: Their logs mention a transmitter sequence. If you find it, send it. Then get out of there.
+    clip: {fileID: 8300000, guid: ea7a1dadac355439e9c794bc8b52ce12, type: 3}
+  - id: brief_5
+    key: One more thing. The last call we got said something in those woods listens. Keep it quiet up there. Every step. Every switch.
+    speaker: DISPATCH
+    subtitle: One more thing. The last call we got said something in those woods listens. Keep it quiet up there. Every step. Every switch.
+    clip: {fileID: 8300000, guid: 64bd5bd65598147388dfdf0d4606beb2, type: 3}
+  - id: brief_6
+    key: Dispatch out.
+    speaker: DISPATCH
+    subtitle: Dispatch out.
+    clip: {fileID: 8300000, guid: 190287e52b238426d8f18c13c66e281f, type: 3}
+  - id: obj_fuel
+    key: Restore power. The generator is out of fuel. Find a fuel can (try the storage shed).
+    speaker: DISPATCH
+    subtitle: Station's on generator power, and that generator's run dry. There should be a fuel can out by the storage shed.
+    clip: {fileID: 8300000, guid: d47dc1d81c3514043a2f45eba07daf59, type: 3}
+  - id: obj_carry
+    key: 'Carry the fuel can to the generator beside the station. Walk: it sloshes.'
+    speaker: DISPATCH
+    subtitle: Got it? Walk it back to the generator. Easy now. That can sloshes, and sound carries up there.
+    clip: {fileID: 8300000, guid: ca45352e3a6ea4c35878414a8562b928, type: 3}
+  - id: obj_start
+    key: 'Start the generator: pull the starter cord.'
+    speaker: DISPATCH
+    subtitle: Tank's full. Pull the cord. It might take a couple of tries.
+    clip: {fileID: 8300000, guid: df79ea20334a14d74beda71f4b32072b, type: 3}
+  - id: gen_warn
+    key: That's loud. Too loud. If anything out there heard that, get inside. Find somewhere to hide, and stay still.
+    speaker: DISPATCH
+    subtitle: That's loud. Too loud. If anything out there heard that, get inside. Find somewhere to hide, and stay still.
+    clip: {fileID: 8300000, guid: 84f93409b2aef4bc5bad82f1eb90aa46, type: 3}
+  - id: obj_fuse
+    key: Restore power. Find a spare fuse (try the operator office) and seat it in the fuse box in the storage room.
+    speaker: DISPATCH
+    subtitle: Generator's running, but the station is still dark. You'll need a spare fuse. Try the operator office, then the fuse box in the storage room.
+    clip: {fileID: 8300000, guid: aa7b5331ccd054d5a9dfbd4be1a1710e, type: 3}
+  - id: obj_breakers
+    key: Restore power. Set the six breakers to match the maintenance schedule note.
+    speaker: DISPATCH
+    subtitle: Fuse is in. Now the breakers. There should be a maintenance note with the schedule.
+    clip: {fileID: 8300000, guid: fa7631bc9d72942feb6d0de2484b193e, type: 3}
+  - id: obj_console
+    key: Power is on. Go to the radio console in the control room and tune the signals.
+    speaker: DISPATCH
+    subtitle: Lights are on. Get to the radio console in the control room and start tuning.
+    clip: {fileID: 8300000, guid: 0bb90a0530dbd417fbbdabaf57299cb5, type: 3}
+  - id: obj_send
+    key: 'You have the whole sequence (journal: J). Enter it on the radio console: the rightmost button, SEND.'
+    speaker: DISPATCH
+    subtitle: That's the whole sequence. Enter it on the console. The button on the far right sends it.
+    clip: {fileID: 8300000, guid: 8b5ab15ccaef846f6966ef68b826cff2, type: 3}
+  - id: obj_escape
+    key: The tower answered. Run! Get back down the road to your truck.
+    speaker: DISPATCH
+    subtitle: They answered? Unit three, get out of there. Your truck is at the bottom of the road. Run. Now!
+    clip: {fileID: 8300000, guid: 8bfb951dfb7da4abb8193932de3b5e2a, type: 3}
+  - id: hale_a1
+    key: This is Operator Hale, Radio Station Nine. If anyone can hear this, do not call back.
+    speaker: OPERATOR HALE
+    subtitle: This is Operator Hale, Radio Station Nine. If anyone can hear this, do not call back.
+    clip: {fileID: 8300000, guid: c298fb4d506a24ae78422ee4ff515ce3, type: 3}
+  - id: hale_a2
+    key: It listens for us. Every footstep. Every switch. Every word we put on the air.
+    speaker: OPERATOR HALE
+    subtitle: It listens for us. Every footstep. Every switch. Every word we put on the air.
+    clip: {fileID: 8300000, guid: dd8a8e7250f4a4454af93b7364420510, type: 3}
+  - id: hale_a3
+    key: 'Keep the volume low and your voice lower. First part of the sequence: seven.'
+    speaker: OPERATOR HALE
+    subtitle: 'Keep the volume low and your voice lower. First part of the sequence: seven.'
+    clip: {fileID: 8300000, guid: 2e747d283b5b3409fbc865ec3cfbfa57, type: 3}
+  - id: hale_b1
+    key: Maintenance notice for all staff. The generator feed now runs through the south store.
+    speaker: OPERATOR HALE
+    subtitle: Maintenance notice for all staff. The generator feed now runs through the south store.
+    clip: {fileID: 8300000, guid: af0931663ab4048129b317fb0c721179, type: 3}
+  - id: hale_b2
+    key: Throw the breakers in order before the console will hold power.
+    speaker: OPERATOR HALE
+    subtitle: Throw the breakers in order before the console will hold power.
+    clip: {fileID: 8300000, guid: 3ea0756dc2f9540d3aaab7105e8c379c, type: 3}
+  - id: hale_b3
+    key: 'Second part of the transmitter sequence: three.'
+    speaker: OPERATOR HALE
+    subtitle: 'Second part of the transmitter sequence: three.'
+    clip: {fileID: 8300000, guid: 40a310d4b3fd94f4fbc404829668ad6d, type: 3}
+  - id: hale_c1
+    key: Nine days since the last relief crew. The tower is still broadcasting. We did not switch it on.
+    speaker: OPERATOR HALE
+    subtitle: Nine days since the last relief crew. The tower is still broadcasting. We did not switch it on.
+    clip: {fileID: 8300000, guid: 827d0e2a967a343099dcfed664193c15, type: 3}
+  - id: hale_c2
+    key: If you restore the transmitter it will answer. Some signals should never be answered.
+    speaker: OPERATOR HALE
+    subtitle: If you restore the transmitter it will answer. Some signals should never be answered.
+    clip: {fileID: 8300000, guid: abc419fda33934997b9e323b49cb8d9f, type: 3}
+  - id: hale_c3
+    key: 'Final part of the sequence: nine. Do not stay.'
+    speaker: OPERATOR HALE
+    subtitle: 'Final part of the sequence: nine. Do not stay.'
+    clip: {fileID: 8300000, guid: 364817036c0e847788d1b2f4df811442, type: 3}
+  - id: tower_1
+    key: ...we hear you.
+    speaker: THE TOWER
+    subtitle: ...we hear you.
+    clip: {fileID: 8300000, guid: 9a9c55e1aa8b3411a8faa989de5aadba, type: 3}
+  - id: tower_2
+    key: Stay where you are.
+    speaker: THE TOWER
+    subtitle: Stay where you are.
+    clip: {fileID: 8300000, guid: 5b96261936f874da696e385156483ad7, type: 3}
+  - id: tower_3
+    key: We are coming for you.
+    speaker: THE TOWER
+    subtitle: We are coming for you.
+    clip: {fileID: 8300000, guid: 038a9065c6d36440fb459c283cd3b201, type: 3}
+  - id: end_1
+    key: Unit three? Unit three, we lost your signal. Do you copy?
+    speaker: DISPATCH
+    subtitle: Unit three? Unit three, we lost your signal. Do you copy?
+    clip: {fileID: 8300000, guid: bcbe4b215e5c94af6bc57010f75d9bae, type: 3}
+  - id: end_2
+    key: Unit three... respond.
+    speaker: DISPATCH
+    subtitle: Unit three... respond.
+    clip: {fileID: 8300000, guid: 85446dd29e9f8418cb4aca549a4ffbd6, type: 3}
+  - id: esc_gate
+    key: Keep going. Straight down the road. Don't stop for anything.
+    speaker: DISPATCH
+    subtitle: Keep going. Straight down the road. Don't stop for anything.
+    clip: {fileID: 8300000, guid: 08a353534fa414599944ed903f0b6392, type: 3}
+  - id: esc_mid
+    key: Something is on the scope behind you, and it's fast. Run!
+    speaker: DISPATCH
+    subtitle: Something is on the scope behind you, and it's fast. Run!
+    clip: {fileID: 8300000, guid: 7feef8803ed364a4d93eaa558d1b6769, type: 3}
+  - id: esc_truck
+    key: I can see your headlights. Get in the truck!
+    speaker: DISPATCH
+    subtitle: I can see your headlights. Get in the truck!
+    clip: {fileID: 8300000, guid: 55be30af2e3504a7fb9edde96b636f72, type: 3}
+  - id: tower_4
+    key: You cannot leave.
+    speaker: THE TOWER
+    subtitle: You cannot leave.
+    clip: {fileID: 8300000, guid: bdacff46e56184b2990c1e2bd44fa1e5, type: 3}
+  - id: tower_5
+    key: We hear every step.
+    speaker: THE TOWER
+    subtitle: We hear every step.
+    clip: {fileID: 8300000, guid: d65b8480f292c47f3a1ce2f23840cb1b, type: 3}
+  - id: tape1_1
+    key: Relief crew log, day one. Quinn recording, with Reyes.
+    speaker: 'TAPE: QUINN'
+    subtitle: Relief crew log, day one. Quinn recording, with Reyes.
+    clip: {fileID: 8300000, guid: eeec40268d7ea484c97129a6043b48e3, type: 3}
+  - id: tape1_2
+    key: Hale wasn't here when we got up the hill. Front door unlocked. His coffee was still warm on the console.
+    speaker: 'TAPE: QUINN'
+    subtitle: Hale wasn't here when we got up the hill. Front door unlocked. His coffee was still warm on the console.
+    clip: {fileID: 8300000, guid: 249c377587b21453aa0801b96ca4a8fa, type: 3}
+  - id: tape1_3
+    key: Dispatch came on the night line an hour later. Said hold position and get the transmitter working. So that's what we'll do.
+    speaker: 'TAPE: QUINN'
+    subtitle: Dispatch came on the night line an hour later. Said hold position and get the transmitter working. So that's what we'll do.
+    clip: {fileID: 8300000, guid: 8c12cf4922ca3433bbd8c6469278e34e, type: 3}
+  - id: tape2_1
+    key: Day three. Reyes. Quinn's asleep, so I'll keep this quiet.
+    speaker: 'TAPE: REYES'
+    subtitle: Day three. Reyes. Quinn's asleep, so I'll keep this quiet.
+    clip: {fileID: 8300000, guid: 75c248419712648d08e357581cfc34fd, type: 3}
+  - id: tape2_2
+    key: Something walked around the cabin all night. Slow. It never came to the windows. It just stopped, every few steps, and listened.
+    speaker: 'TAPE: REYES'
+    subtitle: Something walked around the cabin all night. Slow. It never came to the windows. It just stopped, every few steps, and listened.
+    clip: {fileID: 8300000, guid: bb1b29435c13347fc8a5a53a0313d9aa, type: 3}
+  - id: tape2_3
+    key: Dispatch called again at two. Same voice, same words. Keep working, you're close. I didn't tell them about the footsteps. They already sounded like they knew.
+    speaker: 'TAPE: REYES'
+    subtitle: Dispatch called again at two. Same voice, same words. Keep working, you're close. I didn't tell them about the footsteps. They already sounded like they knew.
+    clip: {fileID: 8300000, guid: c9de2f8e4d0ff4ee9a7e763bebf63b88, type: 3}
+  - id: tape3_1
+    key: Day five. The generator ran dry this afternoon. Reyes took the can out at dusk.
+    speaker: 'TAPE: QUINN'
+    subtitle: Day five. The generator ran dry this afternoon. Reyes took the can out at dusk.
+    clip: {fileID: 8300000, guid: 3641721e93e0a459ab19f7f8ac2d1015, type: 3}
+  - id: tape3_2
+    key: I heard it start. I heard it roar. Then I heard it stop, and he didn't come back in.
+    speaker: 'TAPE: QUINN'
+    subtitle: I heard it start. I heard it roar. Then I heard it stop, and he didn't come back in.
+    clip: {fileID: 8300000, guid: 9b15e1f384ae443d08f37681aaf41b80, type: 3}
+  - id: tape3_3
+    key: Dispatch says send the sequence and help will come. I keep asking myself who else is out here to hear it.
+    speaker: 'TAPE: QUINN'
+    subtitle: Dispatch says send the sequence and help will come. I keep asking myself who else is out here to hear it.
+    clip: {fileID: 8300000, guid: 990768cdc63c549a5bb0113c2c353921, type: 3}
+  - id: tape4_1
+    key: Day six. This is the last tape.
+    speaker: 'TAPE: QUINN'
+    subtitle: Day six. This is the last tape.
+    clip: {fileID: 8300000, guid: 456cfdeadc01249519067cfaed3b2dd3, type: 3}
+  - id: tape4_2
+    key: I got through to the County office on the day line this morning. I asked who works Dispatch at night.
+    speaker: 'TAPE: QUINN'
+    subtitle: I got through to the County office on the day line this morning. I asked who works Dispatch at night.
+    clip: {fileID: 8300000, guid: 34c59d24ec55a48abb6ce1fa13094cfb, type: 3}
+  - id: tape4_3
+    key: They said nobody. The night line was shut down eleven years ago. There is no one on it.
+    speaker: 'TAPE: QUINN'
+    subtitle: They said nobody. The night line was shut down eleven years ago. There is no one on it.
+    clip: {fileID: 8300000, guid: 5ec93771a4d56411abcc670e228dfde4, type: 3}
+  - id: tape4_4
+    key: 'Hale sent the sequence. Reyes was going to. Whoever finds this: if Dispatch tells you to send it, don''t-'
+    speaker: 'TAPE: QUINN'
+    subtitle: 'Hale sent the sequence. Reyes was going to. Whoever finds this: if Dispatch tells you to send it, don''t-'
+    clip: {fileID: 8300000, guid: 4adde33df0a7f42e899ee40ac56ec658, type: 3}
+  - id: twist_dispatch
+    key: Unit three. Don't listen to old tapes. S-s-send the sequence.
+    speaker: DISPATCH
+    subtitle: Unit three. Don't listen to old tapes. S-s-send the sequence.
+    clip: {fileID: 8300000, guid: 12f11d5b78c024c27b10cc47e97f5c17, type: 3}
+  - id: real_1
+    key: County Dispatch to unit three. Unit three, do you copy?
+    speaker: COUNTY DISPATCH
+    subtitle: County Dispatch to unit three. Unit three, do you copy?
+    clip: {fileID: 8300000, guid: f91b705a06903478095da9b1a433dcce, type: 3}
+  - id: real_2
+    key: Unit three, we've been trying to raise you for over an hour. What's your location?
+    speaker: COUNTY DISPATCH
+    subtitle: Unit three, we've been trying to raise you for over an hour. What's your location?
+    clip: {fileID: 8300000, guid: a2c4c5622d8744fd6bfc28b15bf47cc0, type: 3}
+  - id: real_3
+    key: Radio Station Nine? Unit three, we never sent you up there.
+    speaker: COUNTY DISPATCH
+    subtitle: Radio Station Nine? Unit three, we never sent you up there.
+    clip: {fileID: 8300000, guid: 9c4da050b618847a48278efc4b7bcfd2, type: 3}
+  - id: real_4
+    key: Who have you been talking to?
+    speaker: COUNTY DISPATCH
+    subtitle: Who have you been talking to?
+    clip: {fileID: 8300000, guid: c4dabd26b12094fc39298860fe379292, type: 3}
+  - id: intro_1
+    key: Case file, Radio Station Nine, Fraser Range. Filed by County Dispatch, Sector Seven.
+    speaker: COUNTY DISPATCH
+    subtitle: Case file, Radio Station Nine, Fraser Range. Filed by County Dispatch, Sector Seven.
+    clip: {fileID: 8300000, guid: bbeb4eed8deee4cd9b6162d36eba26ab, type: 3}
+  - id: intro_2
+    key: On October the fourteenth, Station Nine stopped transmitting without warning.
+    speaker: COUNTY DISPATCH
+    subtitle: On October the fourteenth, Station Nine stopped transmitting without warning.
+    clip: {fileID: 8300000, guid: 00522ca927b074ddea03ba0832478130, type: 3}
+  - id: intro_3
+    key: A two person relief crew, technicians Quinn and Reyes, was sent to restore the signal.
+    speaker: COUNTY DISPATCH
+    subtitle: A two person relief crew, technicians Quinn and Reyes, was sent to restore the signal.
+    clip: {fileID: 8300000, guid: feead7f40a7a7433e83f61a63672167d, type: 3}
+  - id: intro_4
+    key: Neither of them called in again.
+    speaker: COUNTY DISPATCH
+    subtitle: Neither of them called in again.
+    clip: {fileID: 8300000, guid: d22c45d6c021c4a18a4276832a51f373, type: 3}
+  - id: intro_5
+    key: The search was suspended after three weeks. The station was logged as abandoned.
+    speaker: COUNTY DISPATCH
+    subtitle: The search was suspended after three weeks. The station was logged as abandoned.
+    clip: {fileID: 8300000, guid: 154c9561ce1ce43e5bf457f329a32733, type: 3}
+  - id: intro_6
+    key: Forty days later, the station came back on the air.
+    speaker: COUNTY DISPATCH
+    subtitle: Forty days later, the station came back on the air.
+    clip: {fileID: 8300000, guid: 176c476e8128146899c4bfec9bcd04b6, type: 3}
+  - id: intro_7
+    key: We did not reopen it.
+    speaker: COUNTY DISPATCH
+    subtitle: We did not reopen it.
+    clip: {fileID: 8300000, guid: ea9ea61b0ea744533920dd2b8e55bed6, type: 3}
+  - id: intro_8
+    key: ...is anyone still listening...
+    speaker: ???
+    subtitle: ...is anyone still listening...
+    clip: {fileID: 8300000, guid: d76a95555ea1847c9973a41babd57a35, type: 3}
+  - id: outro_1
+    key: Incident report, addendum. Survivor testimony confirms what the equipment logs already showed.
+    speaker: COUNTY DISPATCH
+    subtitle: Incident report, addendum. Survivor testimony confirms what the equipment logs already showed.
+    clip: {fileID: 8300000, guid: 047377a1fb8e54a2f952dfb0de1984f0, type: 3}
+  - id: outro_2
+    key: The transmitter at Station Nine never stopped broadcasting.
+    speaker: COUNTY DISPATCH
+    subtitle: The transmitter at Station Nine never stopped broadcasting.
+    clip: {fileID: 8300000, guid: 2f4a7960cdcb743d7974deb38f945305, type: 3}
+  - id: outro_3
+    key: Sector Four has opened an identical file. Relay Station Twelve reported the same pattern two nights ago.
+    speaker: COUNTY DISPATCH
+    subtitle: Sector Four has opened an identical file. Relay Station Twelve reported the same pattern two nights ago.
+    clip: {fileID: 8300000, guid: b3fb9aa72e3244f0e8d37fda71c14622, type: 3}
+  - id: outro_4
+    key: ...the tower is still answering...
+    speaker: ???
+    subtitle: ...the tower is still answering...
+    clip: {fileID: 8300000, guid: e2d027a77ba474733b84acc075238f15, type: 3}
+  - id: relay_1
+    key: ...Relay Twelve... one... zero... four... point two... we are still listening...
+    speaker: ???
+    subtitle: ...Relay Twelve... one... zero... four... point two... we are still listening...
+    clip: {fileID: 8300000, guid: 27f99ff44881b46af8c28bc367ccd8df, type: 3}
+  - id: c2_open_1
+    key: Elias, it's Dispatch. Good. You made it to Harlow.
+    speaker: DISPATCH
+    subtitle: Elias, it's Dispatch. Good. You made it to Harlow.
+    clip: {fileID: 8300000, guid: 277c6bc7021334f5ea524a728e87fddd, type: 3}
+  - id: c2_open_2
+    key: The road bridge is down. Cross on the old rail bridge, east of you.
+    speaker: DISPATCH
+    subtitle: The road bridge is down. Cross on the old rail bridge, east of you.
+    clip: {fileID: 8300000, guid: 942b968592ea445dba265747eecc5f4d, type: 3}
+  - id: c2_open_3
+    key: Relay Station Twelve is inside the telephone exchange, up Main Street. Get it carrying again.
+    speaker: DISPATCH
+    subtitle: Relay Station Twelve is inside the telephone exchange, up Main Street. Get it carrying again.
+    clip: {fileID: 8300000, guid: 5e5fd290e0ac04cd9a03683570830982, type: 3}
+  - id: c2_open_4
+    key: The rain is your friend tonight. When it's loud, move. When it goes quiet, so do you.
+    speaker: DISPATCH
+    subtitle: The rain is your friend tonight. When it's loud, move. When it goes quiet, so do you.
+    clip: {fileID: 8300000, guid: a76605db3ad534f07a245df1aec0db7e, type: 3}
+  - id: c2_ex_1
+    key: You're in. Sector Four left three repeater beacons around the site. Your handheld will point you to them.
+    speaker: DISPATCH
+    subtitle: You're in. Sector Four left three repeater beacons around the site. Your handheld will point you to them.
+    clip: {fileID: 8300000, guid: 35d1d094b1bf74f3fa9b77cc05cff092, type: 3}
+  - id: c2_ex_2
+    key: Each one holds part of the relay route. Then patch it on the panel.
+    speaker: DISPATCH
+    subtitle: Each one holds part of the relay route. Then patch it on the panel.
+    clip: {fileID: 8300000, guid: 3bd5b769b0102498ab63a2a26a95d818, type: 3}
+  - id: c2_beacons
+    key: That's all three. Patch the relay, Elias. Quickly.
+    speaker: DISPATCH
+    subtitle: That's all three. Patch the relay, Elias. Quickly.
+    clip: {fileID: 8300000, guid: 3603a2423d2134338893bf7f94b82b74, type: 3}
+  - id: c2_patched_1
+    key: The relay is carrying. One more thing. The dish on the mast is pointing the wrong way.
+    speaker: DISPATCH
+    subtitle: The relay is carrying. One more thing. The dish on the mast is pointing the wrong way.
+    clip: {fileID: 8300000, guid: 078ebd7ae7e884318bd6c4fe6cb6de9e, type: 3}
+  - id: c2_patched_2
+    key: The crank is at the very top. Climb. And don't look back for long.
+    speaker: DISPATCH
+    subtitle: The crank is at the very top. Climb. And don't look back for long.
+    clip: {fileID: 8300000, guid: 094c274900d234fa3a16794067a01658, type: 3}
+  - id: c2_twist_1
+    key: There. The line north is open.
+    speaker: DISPATCH
+    subtitle: There. The line north is open.
+    clip: {fileID: 8300000, guid: 83dbdb0ae8f734dd692306e82208397a, type: 3}
+  - id: c2_twist_2
+    key: ...they would not open it for us... you did... thank you, Elias...
+    speaker: ???
+    subtitle: ...they would not open it for us... you did... thank you, Elias...
+    clip: {fileID: 8300000, guid: b9aac322912f449a4b5605f0a923e0d5, type: 3}
+  - id: lin_1
+    key: This is Lin, Sector Four. Marsh is gone. Okafor went down to the basement and never came back up.
+    speaker: LIN (TAPE)
+    subtitle: This is Lin, Sector Four. Marsh is gone. Okafor went down to the basement and never came back up.
+    clip: {fileID: 8300000, guid: cc3655287b6384375a6bc025f1a9b8be, type: 3}
+  - id: lin_2
+    key: The voice on the radio keeps telling me to turn the dish north. Marsh said never. Whatever it says.
+    speaker: LIN (TAPE)
+    subtitle: The voice on the radio keeps telling me to turn the dish north. Marsh said never. Whatever it says.
+    clip: {fileID: 8300000, guid: af3ef19198597453286d183b583bb870, type: 3}
+  - id: lin_3
+    key: So I'm going up the mast to cut the feed. There's someone standing on the roof across the street.
+    speaker: LIN (TAPE)
+    subtitle: So I'm going up the mast to cut the feed. There's someone standing on the roof across the street.
+    clip: {fileID: 8300000, guid: d4235e21c205c4a64844b5eba18370e3, type: 3}
+  - id: lin_4
+    key: It wasn't there a minute ago. It's closer every time I look up from the ladder. Don't turn that dish.
+    speaker: LIN (TAPE)
+    subtitle: It wasn't there a minute ago. It's closer every time I look up from the ladder. Don't turn that dish.
+    clip: {fileID: 8300000, guid: 41a2a814f30e04b9c90774aa23206b75, type: 3}
+  - id: c2_out_1
+    key: Incident report, Sector Four. At two forty in the morning, Relay Station Twelve came back online.
+    speaker: COUNTY DISPATCH
+    subtitle: Incident report, Sector Four. At two forty in the morning, Relay Station Twelve came back online.
+    clip: {fileID: 8300000, guid: a4a384259c2ab4080909359e1a0bd481, type: 3}
+  - id: c2_out_2
+    key: Within the hour, every relay on the northern line followed it, one after another.
+    speaker: COUNTY DISPATCH
+    subtitle: Within the hour, every relay on the northern line followed it, one after another.
+    clip: {fileID: 8300000, guid: 3c177db19f49943718547ce3bf5639f7, type: 3}
+  - id: c2_out_3
+    key: All of them carry the same signal, toward a site that appears on no map.
+    speaker: COUNTY DISPATCH
+    subtitle: All of them carry the same signal, toward a site that appears on no map.
+    clip: {fileID: 8300000, guid: 2bde41de2ec4c44f8a369bf504285f29, type: 3}
+  - id: c2_out_4
+    key: ...the source is listening...
+    speaker: ???
+    subtitle: ...the source is listening...
+    clip: {fileID: 8300000, guid: da43da62b032b4d3c8149b53c4c0e2b1, type: 3}
+  - id: c2_drowned_1
+    key: Elias... there's something in that water. Don't splash. Stay out of the deep parts, and keep quiet.
+    speaker: DISPATCH
+    subtitle: Elias... there's something in that water. Don't splash. Stay out of the deep parts, and keep quiet.
+    clip: {fileID: 8300000, guid: 65d972f91cbfb469c830888942e42803, type: 3}

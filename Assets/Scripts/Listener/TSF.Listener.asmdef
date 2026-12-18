@@ -1,0 +1,21 @@
+{
+  "name": "TSF.Listener",
+  "rootNamespace": "TSF.Listener",
+  "references": [
+    "TSF.Audio",
+    "TSF.Player",
+    "TSF.Gameplay",
+    "Unity.InputSystem",
+    "TSF.Doors",
+    "TSF.Interaction"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

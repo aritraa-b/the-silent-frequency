@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e278142a5d5d439595d02f36e3276f7, type: 3}
+  m_Name: Transmission_A_StationLog
+  m_EditorClassIdentifier: TSF.Radio::TSF.Radio.TSF_Transmission
+  id: signal_a
+  title: Station log (placeholder)
+  frequencyTenths: 913
+  lines:
+  - text: This is Operator Hale, Radio Station Nine. If anyone can hear this, do not call back.
+    seconds: 6.0060997
+  - text: It listens for us. Every footstep. Every switch. Every word we put on the air.
+    seconds: 5.7739
+  - text: 'Keep the volume low and your voice lower. First part of the sequence: seven.'
+    seconds: 5.5
+  clueSummary: 'Hale warns that something listens for noise. First part of the transmitter sequence: 7.'
+  clueFragment: 7

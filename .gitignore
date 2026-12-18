@@ -1,0 +1,46 @@
+# ---- Unity: generated, machine-local ----
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+.vs/
+.vscode/
+.idea/
+.gradle/
+sysinfo.txt
+crashlytics-build.properties
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+/[Aa]ssets/AssetStoreTools*
+
+# ---- this project: large outputs and scratch (kept on disk, not in git) ----
+/Builds/
+/Backups/
+/_to_delete/
+/Review/
+/Captures_Ch2/
+/Incoming/
+
+# ---- tools and OS ----
+.DS_Store
+*.blend1
+*.blend2

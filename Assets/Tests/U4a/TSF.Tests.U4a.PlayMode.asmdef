@@ -1,0 +1,27 @@
+{
+  "name": "TSF.Tests.U4a.PlayMode",
+  "rootNamespace": "TSF.Tests.U4a.PlayMode",
+  "references": [
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner",
+    "TSF.Audio",
+    "TSF.Interaction",
+    "TSF.Player",
+    "TSF.Listener",
+    "TSF.Radio",
+    "TSF.Gameplay"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

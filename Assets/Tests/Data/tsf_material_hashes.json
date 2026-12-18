@@ -1,0 +1,106 @@
+{
+  "materials": [
+    {
+      "name": "TSF_Mat_Blue_Grey",
+      "mat_sha256": "5c7dd720f0a5eab591a225dba04e56fcf24ee5d6d0a8c2a5f218b4fd789f7ed7",
+      "meta_sha256": "c42cf8af9690f957583483fff305d317074ab185f63ef5b71e5e9c7bc653e04a",
+      "is_prior_16": true
+    },
+    {
+      "name": "TSF_Mat_Concrete_Grey",
+      "mat_sha256": "9e34e6a517343cb70ed3158a1476f49b6a3beeca281368fae3f96e76ff0893ca",
+      "meta_sha256": "c4e6037f0ad61ffb87ec759392d466a30707c7ff0db3ee85db3a6074e33a4df3",
+      "is_prior_16": true
+    },
+    {
+      "name": "TSF_Mat_Forest_Dark",
+      "mat_sha256": "1ed37c1fee3c1cb747c927ce2a85b15a8dba7556c346a7b04f72c94e4e7f892b",
+      "meta_sha256": "ac6b2c9f5cd9bb01226b96b0c1384dd446052dae4371a83d911e25c54b41e2a3",
+      "is_prior_16": true
+    },
+    {
+      "name": "TSF_Mat_Forest_Light",
+      "mat_sha256": "e4389e77bd4b4a016e18c121a4fb5b69f75ecfef8454067e810f416a23889645",
+      "meta_sha256": "7645538b6e7802b63bc4b5f0548db7dbb534a0457589b313dfaeb51a8d78fe75",
+      "is_prior_16": false
+    },
+    {
+      "name": "TSF_Mat_Forest_Mid",
+      "mat_sha256": "3941fef317ac24c4ee1fe9d795d0e9e2e231a7d78273a93e5bdaefa772de13f0",
+      "meta_sha256": "1f004709ac46b1adfd935476caef37fea3cf371ab4eb9a01676956e111128585",
+      "is_prior_16": true
+    },
+    {
+      "name": "TSF_Mat_Glass_Dark",
+      "mat_sha256": "23fd32812f59d81cba6de0bba397e37f2573140f22b1bde666b070671885d745",
+      "meta_sha256": "52ec5a6c8fbc3d7cc576150b6f49208b74a898137a38f636b75da7e16317be3f",
+      "is_prior_16": true
+    },
+    {
+      "name": "TSF_Mat_Glass_Warm",
+      "mat_sha256": "2159fb199458f364c08729d0f7766b32567902dceefb6fbca2e5059445254528",
+      "meta_sha256": "ec3d1a8d1a378a29bb48c266a5641d6d105fb0a719b4356f9e3ddc6306cfae75",
+      "is_prior_16": true
+    },
+    {
+      "name": "TSF_Mat_Metal_DarkSteel",
+      "mat_sha256": "10e724a775b3c5c548a14295c743cbe900210448ec9898c5e3a649b8142a4225",
+      "meta_sha256": "1e765ffdf279257fe274d96e873e3c7508d23b30d283a2811c1bd974873d3407",
+      "is_prior_16": true
+    },
+    {
+      "name": "TSF_Mat_Metal_Rusted",
+      "mat_sha256": "a95ce176eb7a91c8dddb29706afb39ab5962c50d63d23fe69baf8b0a0ce94068",
+      "meta_sha256": "09ed8d7e0d1c642254464b34a2a7280326420d80108bc7a8dae39725601a438d",
+      "is_prior_16": true
+    },
+    {
+      "name": "TSF_Mat_Paper_Aged",
+      "mat_sha256": "1f4b2251fa6459deb5fdb09a94bfea5cb4358635dc8f1e1c33b14b0c050821c4",
+      "meta_sha256": "380419509ec1bca3b0416b6ab71ba2f51056533ed3c5f92d16176eb754c7c67c",
+      "is_prior_16": true
+    },
+    {
+      "name": "TSF_Mat_Soil_Dirt",
+      "mat_sha256": "5de30f66cb2d7b03da6996b4c02bf77f8081c6c5233d3db08a3bef9b7a3abf11",
+      "meta_sha256": "6109c110e273a2c45a521d316acc973ef970cc50cbbb72e7d58849d84c1ccf24",
+      "is_prior_16": true
+    },
+    {
+      "name": "TSF_Mat_Warm_Light",
+      "mat_sha256": "0d89037d282f353e5d97af022714ca243028ca691a97c53bb7e0b28d40707eb9",
+      "meta_sha256": "1fb1674445dbb21f68e8dc43e25e00e802acd0567135d318f0a55b1b67ddd305",
+      "is_prior_16": true
+    },
+    {
+      "name": "TSF_Mat_Warm_Light_Emissive",
+      "mat_sha256": "e37364e58aa4b3328c2e44eb983f96690d63384ea68e6907f97a3ab8f8f93154",
+      "meta_sha256": "6c6eaf53d72a5739d67c559d66cc0dec2763ebd5ca91adca04099c0ca2ccf436",
+      "is_prior_16": true
+    },
+    {
+      "name": "TSF_Mat_Warning_Red",
+      "mat_sha256": "7aa45fea9a0d6e15d83a61b42d3706c1f426d2578496e6f50e108ae050eef755",
+      "meta_sha256": "4308565da2200a3db4b8b99598ef0e5f674fde7f3c6753e1003c37210b1df652",
+      "is_prior_16": true
+    },
+    {
+      "name": "TSF_Mat_Warning_Red_Emissive",
+      "mat_sha256": "d879cae847846de4bba6796a72256e948369ea1d258dbede633c3a65548ebd47",
+      "meta_sha256": "3f1384b4655b1e0d8db3337bee79442189608e43b453c09ce5cac4310032e2ab",
+      "is_prior_16": true
+    },
+    {
+      "name": "TSF_Mat_Wood_Dark",
+      "mat_sha256": "c8b20fa78ad1c7adb485181b77a2ea6d249a85f010a4fab30fbda05884f45c46",
+      "meta_sha256": "74d21e85ce60957f7b687dbf9c277c175c8115e6b4c7964c07d159cc0faa9716",
+      "is_prior_16": true
+    },
+    {
+      "name": "TSF_Mat_Wood_Weathered",
+      "mat_sha256": "52bb930b016e9266f5cba71800cb27d6b8564ecf0a4b45691561770de49eee69",
+      "meta_sha256": "f127cb97bbe1b1ba420071b97cb7d69a86a5bd7a5a6359734e6a0f29ca2cf8d1",
+      "is_prior_16": true
+    }
+  ]
+}

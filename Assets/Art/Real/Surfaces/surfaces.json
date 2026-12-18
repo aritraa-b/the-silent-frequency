@@ -1,0 +1,68 @@
+{
+ "Siding": {
+  "size": 1.57,
+  "credit": "weathered_plank_siding by Dimitrios Savva, Poly Haven CC0",
+  "normal": true,
+  "metal": false
+ },
+ "WoodDark": {
+  "size": 2.0,
+  "credit": "weathered_planks by Dario Barresi, Dimitrios Savva, Poly Haven CC0",
+  "normal": true,
+  "metal": false
+ },
+ "RoofSlate": {
+  "size": 3.0,
+  "credit": "roof_slates_02 by Rob Tuytel, Poly Haven CC0",
+  "normal": true,
+  "metal": false
+ },
+ "Concrete": {
+  "size": 2.16,
+  "credit": "concrete_wall_007 by C. Baglioni, D. Barresi, R. Cilliers, Poly Haven CC0",
+  "normal": true,
+  "metal": false
+ },
+ "Steel": {
+  "size": 2.0,
+  "credit": "metal_plate_02 by Rob Tuytel, Poly Haven CC0",
+  "normal": true,
+  "metal": true
+ },
+ "Rust": {
+  "size": 2.0,
+  "credit": "rusty_metal_04 by Amal Kumar, Poly Haven CC0",
+  "normal": true,
+  "metal": true
+ },
+ "YellowPaint": {
+  "size": 1.35,
+  "credit": "rusty_metal_03 by Amal Kumar, Poly Haven CC0",
+  "normal": true,
+  "metal": false
+ },
+ "Floor": {
+  "size": 2.03,
+  "credit": "old_wooden_floor_02 by C. Baglioni, J. van Heerden, Poly Haven CC0",
+  "normal": true,
+  "metal": false
+ },
+ "Plaster": {
+  "size": 2.0,
+  "credit": "painted_plaster_wall by Amal Kumar, Poly Haven CC0",
+  "normal": true,
+  "metal": false
+ },
+ "Ceiling": {
+  "size": 1.942,
+  "credit": "wooden_floor_02 by C. Baglioni, R. Cilliers, Poly Haven CC0",
+  "normal": true,
+  "metal": false
+ },
+ "BluePaint": {
+  "size": 2.5,
+  "credit": "blue_metal_plate by Rob Tuytel, Poly Haven CC0",
+  "normal": true,
+  "metal": false
+ }
+}

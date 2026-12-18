@@ -1,0 +1,17 @@
+{
+ "name": "metal_office_desk",
+ "fbx": "metal_office_desk.fbx",
+ "credit": "Metal Office Desk by Ulan Cabanilla (Poly Haven, CC0)",
+ "source": "https://polyhaven.com/a/metal_office_desk",
+ "materials": [
+  {
+   "name": "metal_office_desk",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/metal_office_desk_Base.png",
+   "normal": "Textures/metal_office_desk_Normal.png",
+   "mask": "Textures/metal_office_desk_Mask.png"
+  }
+ ],
+ "maxTexture": 2048
+}

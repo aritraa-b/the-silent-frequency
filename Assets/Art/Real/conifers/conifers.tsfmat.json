@@ -1,0 +1,41 @@
+{
+ "name": "conifers",
+ "fbx": "conifers.fbx",
+ "credit": "\"Tree 3d model Fir Spruce Pine\" and \"Tree 3d model Fir Douglas Pine\" by Varleyhal, Sketchfab Standard licence",
+ "source": "sketchfab",
+ "materials": [
+  {
+   "name": "Bark",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/Bark_Base.png",
+   "normal": "Textures/Bark_Normal.png",
+   "mask": "Textures/Bark_Mask.png"
+  },
+  {
+   "name": "Branches",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Branches_Base.png",
+   "normal": "Textures/Branches_Normal.png",
+   "mask": "Textures/Branches_Mask.png"
+  },
+  {
+   "name": "Bark.001",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/Bark_001_Base.png",
+   "normal": "Textures/Bark_001_Normal.png",
+   "mask": "Textures/Bark_001_Mask.png"
+  },
+  {
+   "name": "Branches.001",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Branches_001_Base.png",
+   "normal": "Textures/Branches_001_Normal.png",
+   "mask": "Textures/Branches_001_Mask.png"
+  }
+ ],
+ "maxTexture": 2048
+}

@@ -1,0 +1,22 @@
+{
+ "ForestFloor": {
+  "tile": 3.0,
+  "credit": "Forest Ground 03 by Rob Tuytel (Poly Haven, CC0)",
+  "normal": true
+ },
+ "RoadDirt": {
+  "tile": 4.7,
+  "credit": "Forest Ground 04 by Rico Cilliers, Rob Tuytel (Poly Haven, CC0)",
+  "normal": true
+ },
+ "Gravel": {
+  "tile": 4.5,
+  "credit": "Gravel Ground 01 by Rob Tuytel (Poly Haven, CC0)",
+  "normal": true
+ },
+ "Moss": {
+  "tile": 3.0,
+  "credit": "Forest Ground 01 by Rob Tuytel (Poly Haven, CC0)",
+  "normal": true
+ }
+}

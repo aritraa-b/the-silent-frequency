@@ -1,0 +1,145 @@
+{
+ "name": "pine_pack",
+ "fbx": "pine_pack.fbx",
+ "credit": "\"Pine trees pack (lowpoly, game ready, LODs)\" by lolipop_1707, CC BY 4.0 (sketchfab.com/3d-models/e1e9c07b8e2e445c943fec660beefba2)",
+ "source": "sketchfab",
+ "materials": [
+  {
+   "name": "Bark_Mat",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/Bark_Mat_Base.png",
+   "normal": "Textures/Bark_Mat_Normal.png",
+   "mask": "Textures/Bark_Mat_Mask.png"
+  },
+  {
+   "name": "Clusters_Mat",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Clusters_Mat_Base.png",
+   "normal": "Textures/Clusters_Mat_Normal.png",
+   "mask": "Textures/Clusters_Mat_Mask.png"
+  },
+  {
+   "name": "Pine_big_1_Billboard_Mat",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Pine_big_1_Billboard_Mat_Base.png",
+   "normal": "Textures/Pine_big_1_Billboard_Mat_Normal.png",
+   "mask": "Textures/Pine_big_1_Billboard_Mat_Mask.png"
+  },
+  {
+   "name": "Pine_big_2_Billboard_Mat",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Pine_big_2_Billboard_Mat_Base.png",
+   "normal": "Textures/Pine_big_2_Billboard_Mat_Normal.png",
+   "mask": "Textures/Pine_big_2_Billboard_Mat_Mask.png"
+  },
+  {
+   "name": "Pine_big_3_Billboard_Mat",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Pine_big_3_Billboard_Mat_Base.png",
+   "normal": "Textures/Pine_big_3_Billboard_Mat_Normal.png",
+   "mask": "Textures/Pine_big_3_Billboard_Mat_Mask.png"
+  },
+  {
+   "name": "Pine_large_1_Billboard_Mat",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Pine_large_1_Billboard_Mat_Base.png",
+   "normal": "Textures/Pine_large_1_Billboard_Mat_Normal.png",
+   "mask": "Textures/Pine_large_1_Billboard_Mat_Mask.png"
+  },
+  {
+   "name": "Pine_large_2_Billboard_Mat",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Pine_large_2_Billboard_Mat_Base.png",
+   "normal": "Textures/Pine_large_2_Billboard_Mat_Normal.png",
+   "mask": "Textures/Pine_large_2_Billboard_Mat_Mask.png"
+  },
+  {
+   "name": "Pine_large_3_Billboard_Mat",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Pine_large_3_Billboard_Mat_Base.png",
+   "normal": "Textures/Pine_large_3_Billboard_Mat_Normal.png",
+   "mask": "Textures/Pine_large_3_Billboard_Mat_Mask.png"
+  },
+  {
+   "name": "Pine_medium_1_Billboard_Mat",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Pine_medium_1_Billboard_Mat_Base.png",
+   "normal": "Textures/Pine_medium_1_Billboard_Mat_Normal.png",
+   "mask": "Textures/Pine_medium_1_Billboard_Mat_Mask.png"
+  },
+  {
+   "name": "Pine_medium_2_Billboard_Mat",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Pine_medium_2_Billboard_Mat_Base.png",
+   "normal": "Textures/Pine_medium_2_Billboard_Mat_Normal.png",
+   "mask": "Textures/Pine_medium_2_Billboard_Mat_Mask.png"
+  },
+  {
+   "name": "Pine_medium_3_Billboard_Mat",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Pine_medium_3_Billboard_Mat_Base.png",
+   "normal": "Textures/Pine_medium_3_Billboard_Mat_Normal.png",
+   "mask": "Textures/Pine_medium_3_Billboard_Mat_Mask.png"
+  },
+  {
+   "name": "Pine_sapling_1_Billboard_Mat",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Pine_sapling_1_Billboard_Mat_Base.png",
+   "normal": "Textures/Pine_sapling_1_Billboard_Mat_Normal.png",
+   "mask": "Textures/Pine_sapling_1_Billboard_Mat_Mask.png"
+  },
+  {
+   "name": "Pine_sapling_2_Billboard_Mat",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Pine_sapling_2_Billboard_Mat_Base.png",
+   "normal": "Textures/Pine_sapling_2_Billboard_Mat_Normal.png",
+   "mask": "Textures/Pine_sapling_2_Billboard_Mat_Mask.png"
+  },
+  {
+   "name": "Pine_sapling_3_Billboard_Mat",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Pine_sapling_3_Billboard_Mat_Base.png",
+   "normal": "Textures/Pine_sapling_3_Billboard_Mat_Normal.png",
+   "mask": "Textures/Pine_sapling_3_Billboard_Mat_Mask.png"
+  },
+  {
+   "name": "Pine_small_1_Billboard_Mat",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Pine_small_1_Billboard_Mat_Base.png",
+   "normal": "Textures/Pine_small_1_Billboard_Mat_Normal.png",
+   "mask": "Textures/Pine_small_1_Billboard_Mat_Mask.png"
+  },
+  {
+   "name": "Pine_small_2_Billboard_Mat",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Pine_small_2_Billboard_Mat_Base.png",
+   "normal": "Textures/Pine_small_2_Billboard_Mat_Normal.png",
+   "mask": "Textures/Pine_small_2_Billboard_Mat_Mask.png"
+  },
+  {
+   "name": "Pine_small_3_Billboard_Mat",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/Pine_small_3_Billboard_Mat_Base.png",
+   "normal": "Textures/Pine_small_3_Billboard_Mat_Normal.png",
+   "mask": "Textures/Pine_small_3_Billboard_Mat_Mask.png"
+  }
+ ],
+ "maxTexture": 2048
+}

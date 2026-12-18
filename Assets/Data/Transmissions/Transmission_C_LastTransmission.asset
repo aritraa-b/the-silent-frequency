@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e278142a5d5d439595d02f36e3276f7, type: 3}
+  m_Name: Transmission_C_LastTransmission
+  m_EditorClassIdentifier: TSF.Radio::TSF.Radio.TSF_Transmission
+  id: signal_c
+  title: The last transmission (placeholder)
+  frequencyTenths: 1042
+  lines:
+  - text: Nine days since the last relief crew. The tower is still broadcasting. We did not switch it on.
+    seconds: 6.435669
+  - text: If you restore the transmitter it will answer. Some signals should never be answered.
+    seconds: 5.5
+  - text: 'Final part of the sequence: nine. Do not stay.'
+    seconds: 4
+  clueSummary: 'The tower broadcasts by itself, and restoring the transmitter will make it answer. Final part of the sequence: 9.'
+  clueFragment: 9

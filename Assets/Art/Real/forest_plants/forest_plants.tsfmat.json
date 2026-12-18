@@ -1,0 +1,25 @@
+{
+ "name": "forest_plants",
+ "fbx": "forest_plants.fbx",
+ "credit": "Fern 02 (R. Cilliers, R. Tuytel), Shrub 02 (R. Cilliers) - Poly Haven (polyhaven.com), CC0",
+ "source": "polyhaven",
+ "materials": [
+  {
+   "name": "fern_02",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/fern_02_Base.png",
+   "normal": "Textures/fern_02_Normal.png",
+   "mask": "Textures/fern_02_Mask.png"
+  },
+  {
+   "name": "shrub_02",
+   "alphaClip": true,
+   "doubleSided": true,
+   "base": "Textures/shrub_02_Base.png",
+   "normal": "Textures/shrub_02_Normal.png",
+   "mask": "Textures/shrub_02_Mask.png"
+  }
+ ],
+ "maxTexture": 2048
+}

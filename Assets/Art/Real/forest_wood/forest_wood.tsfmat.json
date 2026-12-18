@@ -1,0 +1,49 @@
+{
+ "name": "forest_wood",
+ "fbx": "forest_wood.fbx",
+ "credit": "Dead Tree Trunk 02 (J. van Heerden, R. Cilliers), Dead Tree Trunk, Tree Stump 01/02 (Rob Tuytel), Dry Branches Medium 01 (R. Cilliers) - Poly Haven (polyhaven.com), CC0",
+ "source": "polyhaven",
+ "materials": [
+  {
+   "name": "dead_tree_trunk_02",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/dead_tree_trunk_02_Base.png",
+   "normal": "Textures/dead_tree_trunk_02_Normal.png",
+   "mask": "Textures/dead_tree_trunk_02_Mask.png"
+  },
+  {
+   "name": "dead_tree_trunk",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/dead_tree_trunk_Base.png",
+   "normal": "Textures/dead_tree_trunk_Normal.png",
+   "mask": "Textures/dead_tree_trunk_Mask.png"
+  },
+  {
+   "name": "tree_stump_01",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/tree_stump_01_Base.png",
+   "normal": "Textures/tree_stump_01_Normal.png",
+   "mask": "Textures/tree_stump_01_Mask.png"
+  },
+  {
+   "name": "tree_stump_02",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/tree_stump_02_Base.png",
+   "normal": "Textures/tree_stump_02_Normal.png",
+   "mask": "Textures/tree_stump_02_Mask.png"
+  },
+  {
+   "name": "dry_branches_medium_01",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/dry_branches_medium_01_Base.png",
+   "normal": "Textures/dry_branches_medium_01_Normal.png",
+   "mask": "Textures/dry_branches_medium_01_Mask.png"
+  }
+ ],
+ "maxTexture": 2048
+}

@@ -1,0 +1,113 @@
+{
+ "name": "interior_furniture",
+ "fbx": "interior_furniture.fbx",
+ "credit": "Poly Haven (CC0): School Chair 01 (Ethan Place), Cardboard Box 01 (Rahul Chaudhary), Wooden Crate 01 (James Ray Cock), Industrial Pipe Lamp (Mateusz Sadek), Caged Hanging Light and Wooden Bookshelf Worn and Metal Office Desk (Ulan Cabanilla), Korean Fire Extinguisher 01 (UM JOORIN), Worn Metal Rack (Luca B), Wooden Table 03 (Gabriel Radic)",
+ "source": "polyhaven",
+ "materials": [
+  {
+   "name": "SchoolChair_01",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/SchoolChair_01_Base.png",
+   "normal": "Textures/SchoolChair_01_Normal.png",
+   "mask": "Textures/SchoolChair_01_Mask.png"
+  },
+  {
+   "name": "cardboard_box_01",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/cardboard_box_01_Base.png",
+   "normal": "Textures/cardboard_box_01_Normal.png",
+   "mask": "Textures/cardboard_box_01_Mask.png"
+  },
+  {
+   "name": "wooden_crate_01",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/wooden_crate_01_Base.png",
+   "normal": "Textures/wooden_crate_01_Normal.png",
+   "mask": "Textures/wooden_crate_01_Mask.png"
+  },
+  {
+   "name": "industrial_pipe_lamp",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/industrial_pipe_lamp_Base.png",
+   "normal": "Textures/industrial_pipe_lamp_Normal.png",
+   "mask": "Textures/industrial_pipe_lamp_Mask.png"
+  },
+  {
+   "name": "industrial_pipe_lamp_glass",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/industrial_pipe_lamp_glass_Base.png",
+   "normal": "Textures/industrial_pipe_lamp_glass_Normal.png",
+   "mask": "Textures/industrial_pipe_lamp_glass_Mask.png"
+  },
+  {
+   "name": "caged_hanging_light",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/caged_hanging_light_Base.png",
+   "normal": "Textures/caged_hanging_light_Normal.png",
+   "mask": "Textures/caged_hanging_light_Mask.png"
+  },
+  {
+   "name": "korean_fire_extinguisher_01_body",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/korean_fire_extinguisher_01_body_Base.png",
+   "normal": "Textures/korean_fire_extinguisher_01_body_Normal.png",
+   "mask": "Textures/korean_fire_extinguisher_01_body_Mask.png"
+  },
+  {
+   "name": "korean_fire_extinguisher_01_glass",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/korean_fire_extinguisher_01_glass_Base.png",
+   "normal": "Textures/korean_fire_extinguisher_01_glass_Normal.png",
+   "mask": "Textures/korean_fire_extinguisher_01_glass_Mask.png"
+  },
+  {
+   "name": "korean_fire_extinguisher_01_paper",
+   "alphaClip": true,
+   "doubleSided": false,
+   "base": "Textures/korean_fire_extinguisher_01_paper_Base.png",
+   "normal": "Textures/korean_fire_extinguisher_01_paper_Normal.png",
+   "mask": "Textures/korean_fire_extinguisher_01_paper_Mask.png"
+  },
+  {
+   "name": "worn_metal_rack",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/worn_metal_rack_Base.png",
+   "normal": "Textures/worn_metal_rack_Normal.png",
+   "mask": "Textures/worn_metal_rack_Mask.png"
+  },
+  {
+   "name": "wooden_bookshelf_worn",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/wooden_bookshelf_worn_Base.png",
+   "normal": "Textures/wooden_bookshelf_worn_Normal.png",
+   "mask": "Textures/wooden_bookshelf_worn_Mask.png"
+  },
+  {
+   "name": "WoodenTable_03",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/WoodenTable_03_Base.png",
+   "normal": "Textures/WoodenTable_03_Normal.png",
+   "mask": "Textures/WoodenTable_03_Mask.png"
+  },
+  {
+   "name": "metal_office_desk",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/metal_office_desk_Base.png",
+   "normal": "Textures/metal_office_desk_Normal.png",
+   "mask": "Textures/metal_office_desk_Mask.png"
+  }
+ ],
+ "maxTexture": 2048
+}

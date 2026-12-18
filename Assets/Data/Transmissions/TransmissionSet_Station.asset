@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aacb82f2a5f541d8a82a64364de1d6a, type: 3}
+  m_Name: TransmissionSet_Station
+  m_EditorClassIdentifier: TSF.Radio::TSF.Radio.TSF_TransmissionSet
+  transmissions:
+  - {fileID: 11400000, guid: e56df98a68d4644b38e5524957f96cf3, type: 2}
+  - {fileID: 11400000, guid: cada66690606544b18469c06e7fed3d3, type: 2}
+  - {fileID: 11400000, guid: 64ae5dc2682d249e9a71c3d0b34806fd, type: 2}

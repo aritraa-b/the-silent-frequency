@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e278142a5d5d439595d02f36e3276f7, type: 3}
+  m_Name: Transmission_B_Maintenance
+  m_EditorClassIdentifier: TSF.Radio::TSF.Radio.TSF_Transmission
+  id: signal_b
+  title: Maintenance notice (placeholder)
+  frequencyTenths: 977
+  lines:
+  - text: Maintenance notice for all staff. The generator feed now runs through the south store.
+    seconds: 5.5
+  - text: Throw the breakers in order before the console will hold power.
+    seconds: 5
+  - text: 'Second part of the transmitter sequence: three.'
+    seconds: 4
+  clueSummary: 'The generator feed runs through the south store, and the breakers must be thrown in order. Second part of the sequence: 3.'
+  clueFragment: 3

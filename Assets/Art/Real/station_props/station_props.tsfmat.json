@@ -1,0 +1,96 @@
+{
+ "name": "station_props",
+ "fbx": "station_props.fbx",
+ "credit": "\"Muteki Taiga Pickup Rusty\" by Scigh-on (CC BY 4.0); \"Diesel Generator\" by lifmon (CC BY 4.0); Metal Jerrycan (Sean Buckley) and Barrel 03 (Serhii Khromov), Poly Haven CC0",
+ "source": "sketchfab+polyhaven",
+ "materials": [
+  {
+   "name": "phong6",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/phong6_Base.png",
+   "mask": "Textures/phong6_Mask.png"
+  },
+  {
+   "name": "blinn3",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/blinn3_Base.png",
+   "mask": "Textures/blinn3_Mask.png"
+  },
+  {
+   "name": "phong2",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/phong2_Base.png",
+   "mask": "Textures/phong2_Mask.png"
+  },
+  {
+   "name": "phong3",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/phong3_Base.png",
+   "mask": "Textures/phong3_Mask.png"
+  },
+  {
+   "name": "lambert5",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/lambert5_Base.png",
+   "mask": "Textures/lambert5_Mask.png"
+  },
+  {
+   "name": "phong7",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/phong7_Base.png",
+   "mask": "Textures/phong7_Mask.png"
+  },
+  {
+   "name": "lambert1",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/lambert1_Base.png",
+   "mask": "Textures/lambert1_Mask.png"
+  },
+  {
+   "name": "phong5",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/phong5_Base.png",
+   "mask": "Textures/phong5_Mask.png"
+  },
+  {
+   "name": "phong8",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/phong8_Base.png",
+   "mask": "Textures/phong8_Mask.png"
+  },
+  {
+   "name": "Flange_Cap_Material__28",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/Flange_Cap_Material__28_Base.png",
+   "normal": "Textures/Flange_Cap_Material__28_Normal.png",
+   "mask": "Textures/Flange_Cap_Material__28_Mask.png"
+  },
+  {
+   "name": "metal_jerrycan",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/metal_jerrycan_Base.png",
+   "normal": "Textures/metal_jerrycan_Normal.png",
+   "mask": "Textures/metal_jerrycan_Mask.png"
+  },
+  {
+   "name": "barrel_03",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/barrel_03_Base.png",
+   "normal": "Textures/barrel_03_Normal.png",
+   "mask": "Textures/barrel_03_Mask.png"
+  }
+ ],
+ "maxTexture": 2048
+}

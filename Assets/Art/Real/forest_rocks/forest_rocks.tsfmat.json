@@ -1,0 +1,33 @@
+{
+ "name": "forest_rocks",
+ "fbx": "forest_rocks.fbx",
+ "credit": "Rock Moss Set 01/02 by Kless Gyzen, Boulder 01 by Rico Cilliers - Poly Haven (polyhaven.com), CC0",
+ "source": "polyhaven",
+ "materials": [
+  {
+   "name": "rock_moss_set_01",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/rock_moss_set_01_Base.png",
+   "normal": "Textures/rock_moss_set_01_Normal.png",
+   "mask": "Textures/rock_moss_set_01_Mask.png"
+  },
+  {
+   "name": "rock_moss_set_02",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/rock_moss_set_02_Base.png",
+   "normal": "Textures/rock_moss_set_02_Normal.png",
+   "mask": "Textures/rock_moss_set_02_Mask.png"
+  },
+  {
+   "name": "boulder_01",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/boulder_01_Base.png",
+   "normal": "Textures/boulder_01_Normal.png",
+   "mask": "Textures/boulder_01_Mask.png"
+  }
+ ],
+ "maxTexture": 2048
+}

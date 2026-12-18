@@ -1,0 +1,49 @@
+{
+ "name": "radio_gear",
+ "fbx": "radio_gear.fbx",
+ "credit": "\"Comms Room - Assets\" by EvanPetrov (CC BY 4.0); \"Radio_Vostok\" by olegolegperepelica (CC BY 4.0)",
+ "source": "sketchfab",
+ "materials": [
+  {
+   "name": "Seismograph_4096",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/Seismograph_4096_Base.png",
+   "normal": "Textures/Seismograph_4096_Normal.png",
+   "mask": "Textures/Seismograph_4096_Mask.png"
+  },
+  {
+   "name": "OldFax_4096",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/OldFax_4096_Base.png",
+   "normal": "Textures/OldFax_4096_Normal.png",
+   "mask": "Textures/OldFax_4096_Mask.png"
+  },
+  {
+   "name": "MorseReciever_MorseKey_1024",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/MorseReciever_MorseKey_1024_Base.png",
+   "normal": "Textures/MorseReciever_MorseKey_1024_Normal.png",
+   "mask": "Textures/MorseReciever_MorseKey_1024_Mask.png"
+  },
+  {
+   "name": "TableThin_TapeRack_2048",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/TableThin_TapeRack_2048_Base.png",
+   "normal": "Textures/TableThin_TapeRack_2048_Normal.png",
+   "mask": "Textures/TableThin_TapeRack_2048_Mask.png"
+  },
+  {
+   "name": "Radio_texture",
+   "alphaClip": false,
+   "doubleSided": false,
+   "base": "Textures/Radio_texture_Base.png",
+   "normal": "Textures/Radio_texture_Normal.png",
+   "mask": "Textures/Radio_texture_Mask.png"
+  }
+ ],
+ "maxTexture": 2048
+}

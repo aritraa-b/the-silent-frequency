@@ -1,0 +1,1021 @@
+[
+ {
+  "id": "brief_1",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Unit three, this is County Dispatch. Do you copy?",
+  "file": "TSF_VO_brief_1.wav",
+  "seconds": 3.6
+ },
+ {
+  "id": "brief_2",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Radio Station Nine went dark six days ago. No calls, no signal. The relief crew never came back down.",
+  "file": "TSF_VO_brief_2.wav",
+  "seconds": 6.66
+ },
+ {
+  "id": "brief_3",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Get inside, get the power back on, and tune that radio console. Whatever they recorded should tell you what happened.",
+  "file": "TSF_VO_brief_3.wav",
+  "seconds": 6.31
+ },
+ {
+  "id": "brief_4",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Their logs mention a transmitter sequence. If you find it, send it. Then get out of there.",
+  "file": "TSF_VO_brief_4.wav",
+  "seconds": 5.15
+ },
+ {
+  "id": "brief_5",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "One more thing. The last call we got said something in those woods listens. Keep it quiet up there. Every step. Every switch.",
+  "file": "TSF_VO_brief_5.wav",
+  "seconds": 6.5
+ },
+ {
+  "id": "brief_6",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Dispatch out.",
+  "file": "TSF_VO_brief_6.wav",
+  "seconds": 1.34
+ },
+ {
+  "id": "obj_fuel",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Station's on generator power, and that generator's run dry. There should be a fuel can out by the storage shed.",
+  "key": "Restore power. The generator is out of fuel. Find a fuel can (try the storage shed).",
+  "file": "TSF_VO_obj_fuel.wav",
+  "seconds": 6.71
+ },
+ {
+  "id": "obj_carry",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Got it? Walk it back to the generator. Easy now. That can sloshes, and sound carries up there.",
+  "key": "Carry the fuel can to the generator beside the station. Walk: it sloshes.",
+  "file": "TSF_VO_obj_carry.wav",
+  "seconds": 5.49
+ },
+ {
+  "id": "obj_start",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Tank's full. Pull the cord. It might take a couple of tries.",
+  "key": "Start the generator: pull the starter cord.",
+  "file": "TSF_VO_obj_start.wav",
+  "seconds": 3.6
+ },
+ {
+  "id": "gen_warn",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "That's loud. Too loud. If anything out there heard that, get inside. Find somewhere to hide, and stay still.",
+  "file": "TSF_VO_gen_warn.wav",
+  "seconds": 6.19
+ },
+ {
+  "id": "obj_fuse",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Generator's running, but the station is still dark. You'll need a spare fuse. Try the operator office, then the fuse box in the storage room.",
+  "key": "Restore power. Find a spare fuse (try the operator office) and seat it in the fuse box in the storage room.",
+  "file": "TSF_VO_obj_fuse.wav",
+  "seconds": 8.69
+ },
+ {
+  "id": "obj_breakers",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Fuse is in. Now the breakers. There should be a maintenance note with the schedule.",
+  "key": "Restore power. Set the six breakers to match the maintenance schedule note.",
+  "file": "TSF_VO_obj_breakers.wav",
+  "seconds": 4.98
+ },
+ {
+  "id": "obj_console",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Lights are on. Get to the radio console in the control room and start tuning.",
+  "key": "Power is on. Go to the radio console in the control room and tune the signals.",
+  "file": "TSF_VO_obj_console.wav",
+  "seconds": 4.4
+ },
+ {
+  "id": "obj_send",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "That's the whole sequence. Enter it on the console. The button on the far right sends it.",
+  "key": "You have the whole sequence (journal: J). Enter it on the radio console: the rightmost button, SEND.",
+  "file": "TSF_VO_obj_send.wav",
+  "seconds": 4.58
+ },
+ {
+  "id": "obj_escape",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "They answered? Unit three, get out of there. Your truck is at the bottom of the road. Run. Now!",
+  "key": "The tower answered. Run! Get back down the road to your truck.",
+  "file": "TSF_VO_obj_escape.wav",
+  "seconds": 5.24
+ },
+ {
+  "id": "hale_a1",
+  "voice": "hale",
+  "speaker": "OPERATOR HALE",
+  "text": "This is Operator Hale, Radio Station Nine. If anyone can hear this, do not call back.",
+  "file": "TSF_VO_hale_a1.wav",
+  "seconds": 6.54
+ },
+ {
+  "id": "hale_a2",
+  "voice": "hale",
+  "speaker": "OPERATOR HALE",
+  "text": "It listens for us. Every footstep. Every switch. Every word we put on the air.",
+  "file": "TSF_VO_hale_a2.wav",
+  "seconds": 5.2
+ },
+ {
+  "id": "hale_a3",
+  "voice": "hale",
+  "speaker": "OPERATOR HALE",
+  "text": "Keep the volume low and your voice lower. First part of the sequence: seven.",
+  "file": "TSF_VO_hale_a3.wav",
+  "seconds": 4.43
+ },
+ {
+  "id": "hale_b1",
+  "voice": "hale",
+  "speaker": "OPERATOR HALE",
+  "text": "Maintenance notice for all staff. The generator feed now runs through the south store.",
+  "file": "TSF_VO_hale_b1.wav",
+  "seconds": 4.83
+ },
+ {
+  "id": "hale_b2",
+  "voice": "hale",
+  "speaker": "OPERATOR HALE",
+  "text": "Throw the breakers in order before the console will hold power.",
+  "file": "TSF_VO_hale_b2.wav",
+  "seconds": 3.75
+ },
+ {
+  "id": "hale_b3",
+  "voice": "hale",
+  "speaker": "OPERATOR HALE",
+  "text": "Second part of the transmitter sequence: three.",
+  "file": "TSF_VO_hale_b3.wav",
+  "seconds": 2.95
+ },
+ {
+  "id": "hale_c1",
+  "voice": "hale",
+  "speaker": "OPERATOR HALE",
+  "text": "Nine days since the last relief crew. The tower is still broadcasting. We did not switch it on.",
+  "file": "TSF_VO_hale_c1.wav",
+  "seconds": 5.97
+ },
+ {
+  "id": "hale_c2",
+  "voice": "hale",
+  "speaker": "OPERATOR HALE",
+  "text": "If you restore the transmitter it will answer. Some signals should never be answered.",
+  "file": "TSF_VO_hale_c2.wav",
+  "seconds": 4.45
+ },
+ {
+  "id": "hale_c3",
+  "voice": "hale",
+  "speaker": "OPERATOR HALE",
+  "text": "Final part of the sequence: nine. Do not stay.",
+  "file": "TSF_VO_hale_c3.wav",
+  "seconds": 3.46
+ },
+ {
+  "id": "tower_1",
+  "voice": "tower",
+  "speaker": "THE TOWER",
+  "text": "...we hear you.",
+  "key": "...we hear you.",
+  "file": "TSF_VO_tower_1.wav",
+  "seconds": 2.25
+ },
+ {
+  "id": "tower_2",
+  "voice": "tower",
+  "speaker": "THE TOWER",
+  "text": "Stay where you are.",
+  "key": "Stay where you are.",
+  "file": "TSF_VO_tower_2.wav",
+  "seconds": 2.84
+ },
+ {
+  "id": "tower_3",
+  "voice": "tower",
+  "speaker": "THE TOWER",
+  "text": "We are coming for you.",
+  "key": "We are coming for you.",
+  "file": "TSF_VO_tower_3.wav",
+  "seconds": 2.9
+ },
+ {
+  "id": "end_1",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Unit three? Unit three, we lost your signal. Do you copy?",
+  "file": "TSF_VO_end_1.wav",
+  "seconds": 4.06
+ },
+ {
+  "id": "end_2",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Unit three... respond.",
+  "file": "TSF_VO_end_2.wav",
+  "seconds": 1.82
+ },
+ {
+  "id": "esc_gate",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Keep going. Straight down the road. Don't stop for anything.",
+  "file": "TSF_VO_esc_gate.wav",
+  "seconds": 3.9
+ },
+ {
+  "id": "esc_mid",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Something is on the scope behind you, and it's fast. Run!",
+  "file": "TSF_VO_esc_mid.wav",
+  "seconds": 3.55
+ },
+ {
+  "id": "esc_truck",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "I can see your headlights. Get in the truck!",
+  "file": "TSF_VO_esc_truck.wav",
+  "seconds": 2.68
+ },
+ {
+  "id": "tower_4",
+  "voice": "tower",
+  "speaker": "THE TOWER",
+  "text": "You cannot leave.",
+  "file": "TSF_VO_tower_4.wav",
+  "seconds": 2.65
+ },
+ {
+  "id": "tower_5",
+  "voice": "tower",
+  "speaker": "THE TOWER",
+  "text": "We hear every step.",
+  "file": "TSF_VO_tower_5.wav",
+  "seconds": 3.16
+ },
+ {
+  "id": "tape1_1",
+  "voice": "quinn",
+  "speaker": "TAPE: QUINN",
+  "text": "Relief crew log, day one. Quinn recording, with Reyes.",
+  "file": "TSF_VO_tape1_1.wav",
+  "seconds": 5.08
+ },
+ {
+  "id": "tape1_2",
+  "voice": "quinn",
+  "speaker": "TAPE: QUINN",
+  "text": "Hale wasn't here when we got up the hill. Front door unlocked. His coffee was still warm on the console.",
+  "file": "TSF_VO_tape1_2.wav",
+  "seconds": 7.17
+ },
+ {
+  "id": "tape1_3",
+  "voice": "quinn",
+  "speaker": "TAPE: QUINN",
+  "text": "Dispatch came on the night line an hour later. Said hold position and get the transmitter working. So that's what we'll do.",
+  "file": "TSF_VO_tape1_3.wav",
+  "seconds": 8.32
+ },
+ {
+  "id": "tape2_1",
+  "voice": "reyes",
+  "speaker": "TAPE: REYES",
+  "text": "Day three. Reyes. Quinn's asleep, so I'll keep this quiet.",
+  "file": "TSF_VO_tape2_1.wav",
+  "seconds": 5.4
+ },
+ {
+  "id": "tape2_2",
+  "voice": "reyes",
+  "speaker": "TAPE: REYES",
+  "text": "Something walked around the cabin all night. Slow. It never came to the windows. It just stopped, every few steps, and listened.",
+  "file": "TSF_VO_tape2_2.wav",
+  "seconds": 8.61
+ },
+ {
+  "id": "tape2_3",
+  "voice": "reyes",
+  "speaker": "TAPE: REYES",
+  "text": "Dispatch called again at two. Same voice, same words. Keep working, you're close. I didn't tell them about the footsteps. They already sounded like they knew.",
+  "file": "TSF_VO_tape2_3.wav",
+  "seconds": 10.52
+ },
+ {
+  "id": "tape3_1",
+  "voice": "quinn",
+  "speaker": "TAPE: QUINN",
+  "text": "Day five. The generator ran dry this afternoon. Reyes took the can out at dusk.",
+  "file": "TSF_VO_tape3_1.wav",
+  "seconds": 6.56
+ },
+ {
+  "id": "tape3_2",
+  "voice": "quinn",
+  "speaker": "TAPE: QUINN",
+  "text": "I heard it start. I heard it roar. Then I heard it stop, and he didn't come back in.",
+  "file": "TSF_VO_tape3_2.wav",
+  "seconds": 5.65
+ },
+ {
+  "id": "tape3_3",
+  "voice": "quinn",
+  "speaker": "TAPE: QUINN",
+  "text": "Dispatch says send the sequence and help will come. I keep asking myself who else is out here to hear it.",
+  "file": "TSF_VO_tape3_3.wav",
+  "seconds": 7.48
+ },
+ {
+  "id": "tape4_1",
+  "voice": "quinn",
+  "speaker": "TAPE: QUINN",
+  "text": "Day six. This is the last tape.",
+  "file": "TSF_VO_tape4_1.wav",
+  "seconds": 4.37
+ },
+ {
+  "id": "tape4_2",
+  "voice": "quinn",
+  "speaker": "TAPE: QUINN",
+  "text": "I got through to the County office on the day line this morning. I asked who works Dispatch at night.",
+  "file": "TSF_VO_tape4_2.wav",
+  "seconds": 8.87
+ },
+ {
+  "id": "tape4_3",
+  "voice": "quinn",
+  "speaker": "TAPE: QUINN",
+  "text": "They said nobody. The night line was shut down eleven years ago. There is no one on it.",
+  "file": "TSF_VO_tape4_3.wav",
+  "seconds": 6.76
+ },
+ {
+  "id": "tape4_4",
+  "voice": "quinn",
+  "speaker": "TAPE: QUINN",
+  "text": "Hale sent the sequence. Reyes was going to. Whoever finds this: if Dispatch tells you to send it, don't-",
+  "file": "TSF_VO_tape4_4.wav",
+  "seconds": 9.37
+ },
+ {
+  "id": "twist_dispatch",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Unit three. Don't listen to old tapes. S-s-send the sequence.",
+  "file": "TSF_VO_twist_dispatch.wav",
+  "seconds": 6.07
+ },
+ {
+  "id": "real_1",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "County Dispatch to unit three. Unit three, do you copy?",
+  "file": "TSF_VO_real_1.wav",
+  "seconds": 5.15
+ },
+ {
+  "id": "real_2",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "Unit three, we've been trying to raise you for over an hour. What's your location?",
+  "file": "TSF_VO_real_2.wav",
+  "seconds": 6.36
+ },
+ {
+  "id": "real_3",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "Radio Station Nine? Unit three, we never sent you up there.",
+  "file": "TSF_VO_real_3.wav",
+  "seconds": 5.22
+ },
+ {
+  "id": "real_4",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "Who have you been talking to?",
+  "file": "TSF_VO_real_4.wav",
+  "seconds": 2.47
+ },
+ {
+  "id": "intro_1",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "Case file, Radio Station Nine, Fraser Range. Filed by County Dispatch, Sector Seven.",
+  "file": "TSF_VO_intro_1.wav",
+  "seconds": 7.72
+ },
+ {
+  "id": "intro_2",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "On October the fourteenth, Station Nine stopped transmitting without warning.",
+  "file": "TSF_VO_intro_2.wav",
+  "seconds": 5.82
+ },
+ {
+  "id": "intro_3",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "A two person relief crew, technicians Quinn and Reyes, was sent to restore the signal.",
+  "file": "TSF_VO_intro_3.wav",
+  "seconds": 5.98
+ },
+ {
+  "id": "intro_4",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "Neither of them called in again.",
+  "file": "TSF_VO_intro_4.wav",
+  "seconds": 2.05
+ },
+ {
+  "id": "intro_5",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "The search was suspended after three weeks. The station was logged as abandoned.",
+  "file": "TSF_VO_intro_5.wav",
+  "seconds": 5.39
+ },
+ {
+  "id": "intro_6",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "Forty days later, the station came back on the air.",
+  "file": "TSF_VO_intro_6.wav",
+  "seconds": 3.8
+ },
+ {
+  "id": "intro_7",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "We did not reopen it.",
+  "file": "TSF_VO_intro_7.wav",
+  "seconds": 1.72
+ },
+ {
+  "id": "intro_8",
+  "voice": "tower",
+  "speaker": "???",
+  "text": "...is anyone still listening...",
+  "file": "TSF_VO_intro_8.wav",
+  "seconds": 3.7
+ },
+ {
+  "id": "outro_1",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "Incident report, addendum. Survivor testimony confirms what the equipment logs already showed.",
+  "file": "TSF_VO_outro_1.wav",
+  "seconds": 7.74
+ },
+ {
+  "id": "outro_2",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "The transmitter at Station Nine never stopped broadcasting.",
+  "file": "TSF_VO_outro_2.wav",
+  "seconds": 4.59
+ },
+ {
+  "id": "outro_3",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "Sector Four has opened an identical file. Relay Station Twelve reported the same pattern two nights ago.",
+  "file": "TSF_VO_outro_3.wav",
+  "seconds": 7.41
+ },
+ {
+  "id": "outro_4",
+  "voice": "tower",
+  "speaker": "???",
+  "text": "...the tower is still answering...",
+  "file": "TSF_VO_outro_4.wav",
+  "seconds": 4.02
+ },
+ {
+  "id": "relay_1",
+  "voice": "tower",
+  "speaker": "???",
+  "text": "...Relay Twelve... one... zero... four... point two... we are still listening...",
+  "file": "TSF_VO_relay_1.wav",
+  "seconds": 10.6
+ },
+ {
+  "id": "c2_open_1",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Elias, it's Dispatch. Good. You made it to Harlow.",
+  "file": "TSF_VO_c2_open_1.wav",
+  "seconds": 3.5
+ },
+ {
+  "id": "c2_open_2",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "The road bridge is down. Cross on the old rail bridge, east of you.",
+  "file": "TSF_VO_c2_open_2.wav",
+  "seconds": 4.9
+ },
+ {
+  "id": "c2_open_3",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Relay Station Twelve is inside the telephone exchange, up Main Street. Get it carrying again.",
+  "file": "TSF_VO_c2_open_3.wav",
+  "seconds": 6.28
+ },
+ {
+  "id": "c2_open_4",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "The rain is your friend tonight. When it's loud, move. When it goes quiet, so do you.",
+  "file": "TSF_VO_c2_open_4.wav",
+  "seconds": 5.44
+ },
+ {
+  "id": "c2_ex_1",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "You're in. Sector Four left three repeater beacons around the site. Your handheld will point you to them.",
+  "file": "TSF_VO_c2_ex_1.wav",
+  "seconds": 5.41
+ },
+ {
+  "id": "c2_ex_2",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Each one holds part of the relay route. Then patch it on the panel.",
+  "file": "TSF_VO_c2_ex_2.wav",
+  "seconds": 3.72
+ },
+ {
+  "id": "c2_beacons",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "That's all three. Patch the relay, Elias. Quickly.",
+  "file": "TSF_VO_c2_beacons.wav",
+  "seconds": 3.54
+ },
+ {
+  "id": "c2_patched_1",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "The relay is carrying. One more thing. The dish on the mast is pointing the wrong way.",
+  "file": "TSF_VO_c2_patched_1.wav",
+  "seconds": 5.0
+ },
+ {
+  "id": "c2_patched_2",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "The crank is at the very top. Climb. And don't look back for long.",
+  "file": "TSF_VO_c2_patched_2.wav",
+  "seconds": 3.65
+ },
+ {
+  "id": "c2_twist_1",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "There. The line north is open.",
+  "file": "TSF_VO_c2_twist_1.wav",
+  "seconds": 2.35
+ },
+ {
+  "id": "c2_twist_2",
+  "voice": "tower",
+  "speaker": "???",
+  "text": "...they would not open it for us... you did... thank you, Elias...",
+  "file": "TSF_VO_c2_twist_2.wav",
+  "seconds": 5.98
+ },
+ {
+  "id": "lin_1",
+  "voice": "lin",
+  "speaker": "LIN (TAPE)",
+  "text": "This is Lin, Sector Four. Marsh is gone. Okafor went down to the basement and never came back up.",
+  "file": "TSF_VO_lin_1.wav",
+  "seconds": 6.0
+ },
+ {
+  "id": "lin_2",
+  "voice": "lin",
+  "speaker": "LIN (TAPE)",
+  "text": "The voice on the radio keeps telling me to turn the dish north. Marsh said never. Whatever it says.",
+  "file": "TSF_VO_lin_2.wav",
+  "seconds": 5.71
+ },
+ {
+  "id": "lin_3",
+  "voice": "lin",
+  "speaker": "LIN (TAPE)",
+  "text": "So I'm going up the mast to cut the feed. There's someone standing on the roof across the street.",
+  "file": "TSF_VO_lin_3.wav",
+  "seconds": 4.45
+ },
+ {
+  "id": "lin_4",
+  "voice": "lin",
+  "speaker": "LIN (TAPE)",
+  "text": "It wasn't there a minute ago. It's closer every time I look up from the ladder. Don't turn that dish.",
+  "file": "TSF_VO_lin_4.wav",
+  "seconds": 5.67
+ },
+ {
+  "id": "c2_out_1",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "Incident report, Sector Four. At two forty in the morning, Relay Station Twelve came back online.",
+  "file": "TSF_VO_c2_out_1.wav",
+  "seconds": 9.16
+ },
+ {
+  "id": "c2_out_2",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "Within the hour, every relay on the northern line followed it, one after another.",
+  "file": "TSF_VO_c2_out_2.wav",
+  "seconds": 6.28
+ },
+ {
+  "id": "c2_out_3",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "All of them carry the same signal, toward a site that appears on no map.",
+  "file": "TSF_VO_c2_out_3.wav",
+  "seconds": 5.13
+ },
+ {
+  "id": "c2_out_4",
+  "voice": "tower",
+  "speaker": "???",
+  "text": "...the source is listening...",
+  "file": "TSF_VO_c2_out_4.wav",
+  "seconds": 2.63
+ },
+ {
+  "id": "c2_drowned_1",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Elias... there's something in that water. Don't splash. Stay out of the deep parts, and keep quiet.",
+  "file": "TSF_VO_c2_drowned_1.wav",
+  "seconds": 5.7
+ },
+ {
+  "id": "c3_open_1",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Unit three. You followed the lights. Good.",
+  "file": "TSF_VO_c3_open_1.wav",
+  "seconds": 2.64
+ },
+ {
+  "id": "c3_open_2",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Site North-Nine. They built it to listen. Now it is the only thing left up here that can talk back.",
+  "file": "TSF_VO_c3_open_2.wav",
+  "seconds": 5.3
+ },
+ {
+  "id": "c3_open_3",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "The truck won't take you any further, and the gate is locked. Try the guardhouse.",
+  "file": "TSF_VO_c3_open_3.wav",
+  "seconds": 4.52
+ },
+ {
+  "id": "c3_open_4",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Keep your radio on, Elias. I'll tell you where to go.",
+  "file": "TSF_VO_c3_open_4.wav",
+  "seconds": 3.57
+ },
+ {
+  "id": "c3_key",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "The guardhouse door is locked. The guards kept a key in the booth by the gate.",
+  "file": "TSF_VO_c3_key.wav",
+  "seconds": 4.56
+ },
+ {
+  "id": "c3_field_1",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "The mast field. Out here they hear the radio before they hear you.",
+  "file": "TSF_VO_c3_field_1.wav",
+  "seconds": 3.72
+ },
+ {
+  "id": "c3_field_2",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "When the wind drops, so should your voice.",
+  "file": "TSF_VO_c3_field_2.wav",
+  "seconds": 2.78
+ },
+ {
+  "id": "c3_choir",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Don't answer anything that sounds like me.",
+  "file": "TSF_VO_c3_choir.wav",
+  "seconds": 2.3
+ },
+ {
+  "id": "c3_blast",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "The blast door has a hand crank. It is loud. Wait for the wind.",
+  "file": "TSF_VO_c3_blast.wav",
+  "seconds": 3.8
+ },
+ {
+  "id": "c3_bunker_1",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "There's no power down here. Three breakers. Communications, the Archive, and the pump hall.",
+  "file": "TSF_VO_c3_bunker_1.wav",
+  "seconds": 5.58
+ },
+ {
+  "id": "c3_bunker_2",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "The pump hall flooded years ago. Don't splash.",
+  "file": "TSF_VO_c3_bunker_2.wav",
+  "seconds": 3.02
+ },
+ {
+  "id": "c3_breaker_1",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "One.",
+  "file": "TSF_VO_c3_breaker_1.wav",
+  "seconds": 0.62
+ },
+ {
+  "id": "c3_breaker_2",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Two. Don't stop to read the files, Elias.",
+  "file": "TSF_VO_c3_breaker_2.wav",
+  "seconds": 3.13
+ },
+ {
+  "id": "c3_breaker_3",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "That's all three. The transmitter hall is open. Come to me.",
+  "file": "TSF_VO_c3_breaker_3.wav",
+  "seconds": 3.71
+ },
+ {
+  "id": "c3_archive",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "He was the last one here. I kept his voice. It is a good voice.",
+  "file": "TSF_VO_c3_archive.wav",
+  "seconds": 3.99
+ },
+ {
+  "id": "c3_hall_1",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "There you are.",
+  "file": "TSF_VO_c3_hall_1.wav",
+  "seconds": 1.12
+ },
+ {
+  "id": "c3_hall_2",
+  "voice": "dispatch",
+  "speaker": "DISPATCH",
+  "text": "Finish the relay, Elias. Send the signal on, and I will be everywhere at once.",
+  "file": "TSF_VO_c3_hall_2.wav",
+  "seconds": 5.13
+ },
+ {
+  "id": "c3_send_1",
+  "voice": "source",
+  "speaker": "THE SOURCE",
+  "text": "What are you sending?",
+  "file": "TSF_VO_c3_send_1.wav",
+  "seconds": 2.77
+ },
+ {
+  "id": "c3_send_2",
+  "voice": "source",
+  "speaker": "THE SOURCE",
+  "text": "There is nothing on that frequency.",
+  "file": "TSF_VO_c3_send_2.wav",
+  "seconds": 4.14
+ },
+ {
+  "id": "c3_send_3",
+  "voice": "source",
+  "speaker": "THE SOURCE",
+  "text": "Nothing.",
+  "file": "TSF_VO_c3_send_3.wav",
+  "seconds": 2.29
+ },
+ {
+  "id": "c3_run",
+  "voice": "mimic",
+  "speaker": "???",
+  "text": "Unit three. Unit three. Unit three.",
+  "file": "TSF_VO_c3_run.wav",
+  "seconds": 3.73
+ },
+ {
+  "id": "c3_end_1",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "County Dispatch to unit three. Every relay on the northern line went dark at five fourteen this morning.",
+  "file": "TSF_VO_c3_end_1.wav",
+  "seconds": 7.17
+ },
+ {
+  "id": "c3_end_2",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "Unit three, do you copy? Elias?",
+  "file": "TSF_VO_c3_end_2.wav",
+  "seconds": 3.49
+ },
+ {
+  "id": "c3_end_3",
+  "voice": "elias",
+  "speaker": "ELIAS",
+  "text": "I copy. It's quiet up here.",
+  "file": "TSF_VO_c3_end_3.wav",
+  "seconds": 3.31
+ },
+ {
+  "id": "c3_end_4",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "Then come home, Elias. We're sending someone up the north road for you.",
+  "file": "TSF_VO_c3_end_4.wav",
+  "seconds": 5.49
+ },
+ {
+  "id": "c3_secret_1",
+  "voice": "secret",
+  "speaker": "DISPATCH",
+  "text": "Unit three, this is Dispatch. Do you copy?",
+  "file": "TSF_VO_c3_secret_1.wav",
+  "seconds": 5.08
+ },
+ {
+  "id": "c3_mimic_1",
+  "voice": "mimic",
+  "speaker": "???",
+  "text": "Unit three?",
+  "file": "TSF_VO_c3_mimic_1.wav",
+  "seconds": 2.46
+ },
+ {
+  "id": "c3_mimic_2",
+  "voice": "mimic",
+  "speaker": "???",
+  "text": "Over here.",
+  "file": "TSF_VO_c3_mimic_2.wav",
+  "seconds": 2.54
+ },
+ {
+  "id": "c3_mimic_3",
+  "voice": "mimic",
+  "speaker": "???",
+  "text": "Elias.",
+  "file": "TSF_VO_c3_mimic_3.wav",
+  "seconds": 2.4
+ },
+ {
+  "id": "c3_mimic_4",
+  "voice": "mimic",
+  "speaker": "???",
+  "text": "Do you copy?",
+  "file": "TSF_VO_c3_mimic_4.wav",
+  "seconds": 2.63
+ },
+ {
+  "id": "pruitt_1",
+  "voice": "pruitt",
+  "speaker": "PRUITT",
+  "text": "Gate log, night shift. Vance hasn't come up out of the hall in three days.",
+  "file": "TSF_VO_pruitt_1.wav",
+  "seconds": 5.91
+ },
+ {
+  "id": "pruitt_2",
+  "voice": "pruitt",
+  "speaker": "PRUITT",
+  "text": "He still talks to us on the radio, though. Every hour. Same words, every hour. Hold position. Help is coming.",
+  "file": "TSF_VO_pruitt_2.wav",
+  "seconds": 10.05
+ },
+ {
+  "id": "dorsey_1",
+  "voice": "dorsey",
+  "speaker": "DORSEY",
+  "text": "Mast crew. There's no power to the array and the masts are singing anyway.",
+  "file": "TSF_VO_dorsey_1.wav",
+  "seconds": 5.94
+ },
+ {
+  "id": "dorsey_2",
+  "voice": "dorsey",
+  "speaker": "DORSEY",
+  "text": "Something on the southern relays is singing back. Whatever you do, keep your handset off out here.",
+  "file": "TSF_VO_dorsey_2.wav",
+  "seconds": 7.03
+ },
+ {
+  "id": "vance_1",
+  "voice": "vance",
+  "speaker": "OPERATOR VANCE",
+  "text": "This is Operator Vance, Site North-Nine. If the carrier ever comes back, you cancel it with its own shape, inverted.",
+  "file": "TSF_VO_vance_1.wav",
+  "seconds": 7.75
+ },
+ {
+  "id": "vance_2",
+  "voice": "vance",
+  "speaker": "OPERATOR VANCE",
+  "text": "It came in three pieces. Station Nine, Relay Twelve, and this one. Line them up until the trace goes flat.",
+  "file": "TSF_VO_vance_2.wav",
+  "seconds": 7.56
+ },
+ {
+  "id": "vance_3",
+  "voice": "vance",
+  "speaker": "OPERATOR VANCE",
+  "text": "Silence is the only thing it cannot repeat.",
+  "file": "TSF_VO_vance_3.wav",
+  "seconds": 3.25
+ },
+ {
+  "id": "vance_4",
+  "voice": "vance",
+  "speaker": "OPERATOR VANCE",
+  "text": "It learned my voice from the night line. It asks for the relays to be fixed, one at a time. It is very patient.",
+  "file": "TSF_VO_vance_4.wav",
+  "seconds": 6.68
+ },
+ {
+  "id": "vance_5",
+  "voice": "vance",
+  "speaker": "OPERATOR VANCE",
+  "text": "I am going to send the silence. If it works, nobody will ever know this place was here.",
+  "file": "TSF_VO_vance_5.wav",
+  "seconds": 6.19
+ },
+ {
+  "id": "vance_6",
+  "voice": "vance",
+  "speaker": "OPERATOR VANCE",
+  "text": "If you are hearing this, it didn't.",
+  "file": "TSF_VO_vance_6.wav",
+  "seconds": 2.43
+ },
+ {
+  "id": "liaison_1",
+  "voice": "county",
+  "speaker": "COUNTY DISPATCH",
+  "text": "Memo to all units. Site North-Nine is closed. Any voice on the night line calling itself County Dispatch is not us. Do not respond.",
+  "file": "TSF_VO_liaison_1.wav",
+  "seconds": 9.48
+ }
+]
