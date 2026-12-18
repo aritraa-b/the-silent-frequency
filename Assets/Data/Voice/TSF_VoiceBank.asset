@@ -438,3 +438,208 @@ MonoBehaviour:
     speaker: DISPATCH
     subtitle: Elias... there's something in that water. Don't splash. Stay out of the deep parts, and keep quiet.
     clip: {fileID: 8300000, guid: 65d972f91cbfb469c830888942e42803, type: 3}
+  - id: c3_open_1
+    key: Unit three. You followed the lights. Good.
+    speaker: DISPATCH
+    subtitle: Unit three. You followed the lights. Good.
+    clip: {fileID: 8300000, guid: f364a90c02e5048bc83143024fb5244f, type: 3}
+  - id: c3_open_2
+    key: Site North-Nine. They built it to listen. Now it is the only thing left up here that can talk back.
+    speaker: DISPATCH
+    subtitle: Site North-Nine. They built it to listen. Now it is the only thing left up here that can talk back.
+    clip: {fileID: 8300000, guid: 50f991c127aa94b9fa32ad217bae0f8f, type: 3}
+  - id: c3_open_3
+    key: The truck won't take you any further, and the gate is locked. Try the guardhouse.
+    speaker: DISPATCH
+    subtitle: The truck won't take you any further, and the gate is locked. Try the guardhouse.
+    clip: {fileID: 8300000, guid: c4c9450191c3c4de4942147488628396, type: 3}
+  - id: c3_open_4
+    key: Keep your radio on, Elias. I'll tell you where to go.
+    speaker: DISPATCH
+    subtitle: Keep your radio on, Elias. I'll tell you where to go.
+    clip: {fileID: 8300000, guid: 2551429c91ca840c4bb6667299e3342e, type: 3}
+  - id: c3_key
+    key: The guardhouse door is locked. The guards kept a key in the booth by the gate.
+    speaker: DISPATCH
+    subtitle: The guardhouse door is locked. The guards kept a key in the booth by the gate.
+    clip: {fileID: 8300000, guid: caf0caec2cecf48f3b70871b793345d0, type: 3}
+  - id: c3_field_1
+    key: The mast field. Out here they hear the radio before they hear you.
+    speaker: DISPATCH
+    subtitle: The mast field. Out here they hear the radio before they hear you.
+    clip: {fileID: 8300000, guid: 9fefa0f965a4c4c97886c15106acd2f8, type: 3}
+  - id: c3_field_2
+    key: When the wind drops, so should your voice.
+    speaker: DISPATCH
+    subtitle: When the wind drops, so should your voice.
+    clip: {fileID: 8300000, guid: e9ddd259d757d426f9bc3f826ae77947, type: 3}
+  - id: c3_choir
+    key: Don't answer anything that sounds like me.
+    speaker: DISPATCH
+    subtitle: Don't answer anything that sounds like me.
+    clip: {fileID: 8300000, guid: 17f236a617e6c40a2a7055ebccf58f38, type: 3}
+  - id: c3_blast
+    key: The blast door has a hand crank. It is loud. Wait for the wind.
+    speaker: DISPATCH
+    subtitle: The blast door has a hand crank. It is loud. Wait for the wind.
+    clip: {fileID: 8300000, guid: 1d3980f1b73084c84b3bd44f21588ef3, type: 3}
+  - id: c3_bunker_1
+    key: There's no power down here. Three breakers. Communications, the Archive, and the pump hall.
+    speaker: DISPATCH
+    subtitle: There's no power down here. Three breakers. Communications, the Archive, and the pump hall.
+    clip: {fileID: 8300000, guid: a8d8f0c2518a34d49843d2cb045227f2, type: 3}
+  - id: c3_bunker_2
+    key: The pump hall flooded years ago. Don't splash.
+    speaker: DISPATCH
+    subtitle: The pump hall flooded years ago. Don't splash.
+    clip: {fileID: 8300000, guid: 89dcfd66e41b842acaa3b36dd225e17f, type: 3}
+  - id: c3_breaker_1
+    key: One.
+    speaker: DISPATCH
+    subtitle: One.
+    clip: {fileID: 8300000, guid: d25f379e79dac44b8af318ddae279b11, type: 3}
+  - id: c3_breaker_2
+    key: Two. Don't stop to read the files, Elias.
+    speaker: DISPATCH
+    subtitle: Two. Don't stop to read the files, Elias.
+    clip: {fileID: 8300000, guid: 2d2515e4b8a0447a1ac084eea95a25a3, type: 3}
+  - id: c3_breaker_3
+    key: That's all three. The transmitter hall is open. Come to me.
+    speaker: DISPATCH
+    subtitle: That's all three. The transmitter hall is open. Come to me.
+    clip: {fileID: 8300000, guid: 54a0cc02a7ca04bb1b8baa6cb0b37943, type: 3}
+  - id: c3_archive
+    key: He was the last one here. I kept his voice. It is a good voice.
+    speaker: DISPATCH
+    subtitle: He was the last one here. I kept his voice. It is a good voice.
+    clip: {fileID: 8300000, guid: a32d43484c4164ad48cee910ca0c0e55, type: 3}
+  - id: c3_hall_1
+    key: There you are.
+    speaker: DISPATCH
+    subtitle: There you are.
+    clip: {fileID: 8300000, guid: 167c87b905d1144f5925bebdb7ad8c00, type: 3}
+  - id: c3_hall_2
+    key: Finish the relay, Elias. Send the signal on, and I will be everywhere at once.
+    speaker: DISPATCH
+    subtitle: Finish the relay, Elias. Send the signal on, and I will be everywhere at once.
+    clip: {fileID: 8300000, guid: 7b9f3c325d1174cb7a0b4d1d335071cf, type: 3}
+  - id: c3_send_1
+    key: What are you sending?
+    speaker: THE SOURCE
+    subtitle: What are you sending?
+    clip: {fileID: 8300000, guid: c5740e8bb58634d45b0fac6ac5130c77, type: 3}
+  - id: c3_send_2
+    key: There is nothing on that frequency.
+    speaker: THE SOURCE
+    subtitle: There is nothing on that frequency.
+    clip: {fileID: 8300000, guid: 89073b3a9fd9d4a62926dd28ef0bea6d, type: 3}
+  - id: c3_send_3
+    key: Nothing.
+    speaker: THE SOURCE
+    subtitle: Nothing.
+    clip: {fileID: 8300000, guid: a500e06e4ec0a4e6394247e836f1b52a, type: 3}
+  - id: c3_run
+    key: Unit three. Unit three. Unit three.
+    speaker: ???
+    subtitle: Unit three. Unit three. Unit three.
+    clip: {fileID: 8300000, guid: bc257e99b72074dc58c582a54ce470fc, type: 3}
+  - id: c3_end_1
+    key: County Dispatch to unit three. Every relay on the northern line went dark at five fourteen this morning.
+    speaker: COUNTY DISPATCH
+    subtitle: County Dispatch to unit three. Every relay on the northern line went dark at five fourteen this morning.
+    clip: {fileID: 8300000, guid: f887a12ee287945e688c61f81e2f974e, type: 3}
+  - id: c3_end_2
+    key: Unit three, do you copy? Elias?
+    speaker: COUNTY DISPATCH
+    subtitle: Unit three, do you copy? Elias?
+    clip: {fileID: 8300000, guid: a496c077347ba478e8833f5e86a8804a, type: 3}
+  - id: c3_end_3
+    key: I copy. It's quiet up here.
+    speaker: ELIAS
+    subtitle: I copy. It's quiet up here.
+    clip: {fileID: 8300000, guid: e56e61d1ee5d74105891c90c620dea9a, type: 3}
+  - id: c3_end_4
+    key: Then come home, Elias. We're sending someone up the north road for you.
+    speaker: COUNTY DISPATCH
+    subtitle: Then come home, Elias. We're sending someone up the north road for you.
+    clip: {fileID: 8300000, guid: 883b6cd19ca0e4e0aa3f5e404568b47d, type: 3}
+  - id: c3_secret_1
+    key: Unit three, this is Dispatch. Do you copy?
+    speaker: DISPATCH
+    subtitle: Unit three, this is Dispatch. Do you copy?
+    clip: {fileID: 8300000, guid: 9a86db964c3c04834b3cb366921fbef0, type: 3}
+  - id: c3_mimic_1
+    key: Unit three?
+    speaker: ???
+    subtitle: Unit three?
+    clip: {fileID: 8300000, guid: d733c817950ab4d86be1644fe1b08146, type: 3}
+  - id: c3_mimic_2
+    key: Over here.
+    speaker: ???
+    subtitle: Over here.
+    clip: {fileID: 8300000, guid: f58b8ecf599d94b828b98cd64983da07, type: 3}
+  - id: c3_mimic_3
+    key: Elias.
+    speaker: ???
+    subtitle: Elias.
+    clip: {fileID: 8300000, guid: 754da3a4aa87c4ba988b76beb4cb2f1c, type: 3}
+  - id: c3_mimic_4
+    key: Do you copy?
+    speaker: ???
+    subtitle: Do you copy?
+    clip: {fileID: 8300000, guid: 8558a92e3372b4291987565f50134d67, type: 3}
+  - id: pruitt_1
+    key: Gate log, night shift. Vance hasn't come up out of the hall in three days.
+    speaker: PRUITT
+    subtitle: Gate log, night shift. Vance hasn't come up out of the hall in three days.
+    clip: {fileID: 8300000, guid: 1aa8d553b6012418eab3aae83d6cbb90, type: 3}
+  - id: pruitt_2
+    key: He still talks to us on the radio, though. Every hour. Same words, every hour. Hold position. Help is coming.
+    speaker: PRUITT
+    subtitle: He still talks to us on the radio, though. Every hour. Same words, every hour. Hold position. Help is coming.
+    clip: {fileID: 8300000, guid: 4372f596636094f2b882a400342b3cb1, type: 3}
+  - id: dorsey_1
+    key: Mast crew. There's no power to the array and the masts are singing anyway.
+    speaker: DORSEY
+    subtitle: Mast crew. There's no power to the array and the masts are singing anyway.
+    clip: {fileID: 8300000, guid: c66e87d51a6394bb4b5ca6a32251e0d9, type: 3}
+  - id: dorsey_2
+    key: Something on the southern relays is singing back. Whatever you do, keep your handset off out here.
+    speaker: DORSEY
+    subtitle: Something on the southern relays is singing back. Whatever you do, keep your handset off out here.
+    clip: {fileID: 8300000, guid: 48d39db95bb6b4992a513d309eee74fe, type: 3}
+  - id: vance_1
+    key: This is Operator Vance, Site North-Nine. If the carrier ever comes back, you cancel it with its own shape, inverted.
+    speaker: OPERATOR VANCE
+    subtitle: This is Operator Vance, Site North-Nine. If the carrier ever comes back, you cancel it with its own shape, inverted.
+    clip: {fileID: 8300000, guid: 08ae02d909ad34c42b76d4fbce878024, type: 3}
+  - id: vance_2
+    key: It came in three pieces. Station Nine, Relay Twelve, and this one. Line them up until the trace goes flat.
+    speaker: OPERATOR VANCE
+    subtitle: It came in three pieces. Station Nine, Relay Twelve, and this one. Line them up until the trace goes flat.
+    clip: {fileID: 8300000, guid: e2aee8d3445174e62bfbb1fc4e56a5b8, type: 3}
+  - id: vance_3
+    key: Silence is the only thing it cannot repeat.
+    speaker: OPERATOR VANCE
+    subtitle: Silence is the only thing it cannot repeat.
+    clip: {fileID: 8300000, guid: c996c8dff51bc4f46aef878f38e5e529, type: 3}
+  - id: vance_4
+    key: It learned my voice from the night line. It asks for the relays to be fixed, one at a time. It is very patient.
+    speaker: OPERATOR VANCE
+    subtitle: It learned my voice from the night line. It asks for the relays to be fixed, one at a time. It is very patient.
+    clip: {fileID: 8300000, guid: eafca04b37606497297ae432e348335b, type: 3}
+  - id: vance_5
+    key: I am going to send the silence. If it works, nobody will ever know this place was here.
+    speaker: OPERATOR VANCE
+    subtitle: I am going to send the silence. If it works, nobody will ever know this place was here.
+    clip: {fileID: 8300000, guid: 59015085c61714317abf1fd1729e9c6d, type: 3}
+  - id: vance_6
+    key: If you are hearing this, it didn't.
+    speaker: OPERATOR VANCE
+    subtitle: If you are hearing this, it didn't.
+    clip: {fileID: 8300000, guid: 427ca92227b77468ea2975f9dc417d63, type: 3}
+  - id: liaison_1
+    key: Memo to all units. Site North-Nine is closed. Any voice on the night line calling itself County Dispatch is not us. Do not respond.
+    speaker: COUNTY DISPATCH
+    subtitle: Memo to all units. Site North-Nine is closed. Any voice on the night line calling itself County Dispatch is not us. Do not respond.
+    clip: {fileID: 8300000, guid: 477c44c4cd9974e579405e81b2684d14, type: 3}
