@@ -242,7 +242,7 @@ namespace TSF.Editor
             if (note != null)
             {
                 note.ConfigureNote(
-                    "Breaker schedule (placeholder)",
+                    "Breaker schedule",
                     "Levers are numbered left to right.\n\n   1  ON        2  OFF       3  ON\n   4  ON        5  OFF       6  ON\n\n" +
                     "Seat a spare fuse in the fuse box first. Spares are kept in the operator office.",
                     "Read Note");
@@ -313,7 +313,7 @@ namespace TSF.Editor
             if (!AssetDatabase.IsValidFolder(DataFolder)) AssetDatabase.CreateFolder("Assets/Data", "Transmissions");
 
             TSF_Transmission a = CreateTransmission(
-                "Transmission_A_StationLog", "signal_a", "Station log (placeholder)", 913,
+                "Transmission_A_StationLog", "signal_a", "Station log, Operator Hale", 913,
                 new[]
                 {
                     new TSF_TransmissionLine("This is Operator Hale, Radio Station Nine. If anyone can hear this, do not call back.", 5f),
@@ -323,7 +323,7 @@ namespace TSF.Editor
                 "Hale warns that something listens for noise. First part of the transmitter sequence: 7.", "7");
 
             TSF_Transmission b = CreateTransmission(
-                "Transmission_B_Maintenance", "signal_b", "Maintenance notice (placeholder)", 977,
+                "Transmission_B_Maintenance", "signal_b", "Maintenance notice", 977,
                 new[]
                 {
                     new TSF_TransmissionLine("Maintenance notice for all staff. The generator feed now runs through the south store.", 5.5f),
@@ -333,7 +333,7 @@ namespace TSF.Editor
                 "The generator feed runs through the south store, and the breakers must be thrown in order. Second part of the sequence: 3.", "3");
 
             TSF_Transmission c = CreateTransmission(
-                "Transmission_C_LastTransmission", "signal_c", "The last transmission (placeholder)", 1042,
+                "Transmission_C_LastTransmission", "signal_c", "The last transmission", 1042,
                 new[]
                 {
                     new TSF_TransmissionLine("Nine days since the last relief crew. The tower is still broadcasting. We did not switch it on.", 6f),

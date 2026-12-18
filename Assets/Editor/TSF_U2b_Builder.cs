@@ -211,8 +211,8 @@ namespace TSF.Editor
             var clueComp = clueNote.GetComponent<TSF_ReadableNote>() ?? clueNote.AddComponent<TSF_ReadableNote>();
             ConfigureNoteSerialized(
                 clueComp,
-                "Handwritten Sequence Note [PLACEHOLDER]",
-                "[PLACEHOLDER] Monitor frequencies and log relay sequence anomalies. Check Station Breakers in Storage / Electrical Access before engaging Console Power.",
+                "Operator's note",
+                "Log every frequency you hear, even the quiet ones. Anything odd on the relay goes in the book. Check the breakers in the storage room before you switch the console on. - Hale",
                 "Read Note");
             sb.AppendLine($"Wired TSF_ReadableNote + trigger BoxCollider on {clueNote.name} (layer={clueNote.layer})");
 

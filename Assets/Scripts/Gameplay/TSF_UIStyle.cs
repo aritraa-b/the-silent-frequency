@@ -44,15 +44,23 @@ namespace TSF.Gameplay
             Color p = GUI.color; GUI.color = c; GUI.DrawTexture(r, White); GUI.color = p;
         }
 
-        /// <summary>Left-to-right dark gradient behind the menu column.</summary>
+        private static Texture2D _shade;
+
+        /// <summary>Left-to-right dark gradient behind the menu column: one smooth texture, so no seams between strips.</summary>
         public static void SideShade(float width, float alpha)
         {
-            const int steps = 24;
-            for (int i = 0; i < steps; i++)
+            if (_shade == null)
             {
-                float t = i / (float)steps;
-                Fill(new Rect(width * t, 0f, width / steps + 1f, Screen.height), new Color(0.01f, 0.015f, 0.03f, alpha * (1f - t * t)));
+                const int n = 256;
+                _shade = new Texture2D(n, 1, TextureFormat.RGBA32, false) { wrapMode = TextureWrapMode.Clamp, filterMode = FilterMode.Bilinear, hideFlags = HideFlags.HideAndDontSave };
+                var px = new Color[n];
+                for (int i = 0; i < n; i++) { float t = i / (n - 1f); px[i] = new Color(0.01f, 0.015f, 0.03f, 1f - t * t); }
+                _shade.SetPixels(px); _shade.Apply(false, true);
             }
+            Color p = GUI.color;
+            GUI.color = new Color(1f, 1f, 1f, alpha);
+            GUI.DrawTexture(new Rect(0f, 0f, width, Screen.height), _shade, ScaleMode.StretchToFill);
+            GUI.color = p;
         }
     }
 }

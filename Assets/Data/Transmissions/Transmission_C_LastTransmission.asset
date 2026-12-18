@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Transmission_C_LastTransmission
   m_EditorClassIdentifier: TSF.Radio::TSF.Radio.TSF_Transmission
   id: signal_c
-  title: The last transmission (placeholder)
+  title: The last transmission
   frequencyTenths: 1042
   lines:
   - text: Nine days since the last relief crew. The tower is still broadcasting. We did not switch it on.

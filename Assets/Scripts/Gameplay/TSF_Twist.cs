@@ -15,6 +15,9 @@ namespace TSF.Gameplay
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         private static void ResetStatics() { Slipped = false; }
 
+        /// <summary>A new Chapter 1 run (the scene loads): the slip can play again.</summary>
+        public static void ResetForNewRun() { Slipped = false; }
+
         public static void Slip()
         {
             if (Slipped) return;

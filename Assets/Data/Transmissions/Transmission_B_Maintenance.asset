@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Transmission_B_Maintenance
   m_EditorClassIdentifier: TSF.Radio::TSF.Radio.TSF_Transmission
   id: signal_b
-  title: Maintenance notice (placeholder)
+  title: Maintenance notice
   frequencyTenths: 977
   lines:
   - text: Maintenance notice for all staff. The generator feed now runs through the south store.

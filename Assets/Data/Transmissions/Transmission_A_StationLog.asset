@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Transmission_A_StationLog
   m_EditorClassIdentifier: TSF.Radio::TSF.Radio.TSF_Transmission
   id: signal_a
-  title: Station log (placeholder)
+  title: Station log, Operator Hale
   frequencyTenths: 913
   lines:
   - text: This is Operator Hale, Radio Station Nine. If anyone can hear this, do not call back.

@@ -80,6 +80,7 @@ namespace TSF.Gameplay
         private void Awake()
         {
             _lock = new TSF_TransmitterCode(code);
+            TSF_Twist.ResetForNewRun();          // a new night: Dispatch can slip again (a run after the credits too)
         }
 
         private void OnEnable()
@@ -330,6 +331,11 @@ namespace TSF.Gameplay
                 if (kb.enterKey.wasPressedThisFrame || kb.numpadEnterKey.wasPressedThisFrame) Submit();
                 if (kb.escapeKey.wasPressedThisFrame) CloseKeypad();
             }
+            else if (EndChoicesReady && CanContinue && (kb.enterKey.wasPressedThisFrame || kb.numpadEnterKey.wasPressedThisFrame))
+            {
+                TSF.Audio.TSF_ScreenGate.HideGameUi = false;
+                SceneManager.LoadScene(TSF_Progress.ChapterScenes[1]);        // straight on to Chapter 2
+            }
             else if (EndChoicesReady && kb.rKey.wasPressedThisFrame)
             {
                 Restart();
@@ -358,6 +364,8 @@ namespace TSF.Gameplay
         {
             Key.Numpad0, Key.Numpad1, Key.Numpad2, Key.Numpad3, Key.Numpad4, Key.Numpad5, Key.Numpad6, Key.Numpad7, Key.Numpad8, Key.Numpad9,
         };
+
+        private static bool CanContinue => TSF_Progress.CanLoad(2);
 
         private static void Restart()
         {
@@ -539,7 +547,8 @@ namespace TSF.Gameplay
             if (t > 2.5f)
             {
                 GUI.color = new Color(1f, 1f, 1f, 0.7f);
-                GUI.Label(new Rect(cx - 400f, Screen.height - 46f, 800f, 24f), "R  play again     M  main menu     Q  quit", _smallStyle);
+                string keys = CanContinue ? "ENTER  continue to Chapter Two     R  play again     M  main menu     Q  quit" : "R  play again     M  main menu     Q  quit";
+                GUI.Label(new Rect(cx - 600f, Screen.height - 46f, 1200f, 24f), keys, _smallStyle);
             }
             GUI.color = prev;
         }
