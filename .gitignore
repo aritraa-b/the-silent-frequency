@@ -44,3 +44,6 @@ crashlytics-build.properties
 .DS_Store
 *.blend1
 *.blend2
+
+# trailer renders (clips, rough cut, stills): large, kept on disk
+/Trailer/
