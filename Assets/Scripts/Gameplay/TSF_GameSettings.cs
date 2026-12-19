@@ -95,7 +95,29 @@ namespace TSF.Gameplay
         public static readonly string[] ChapterNames = { "THE STATION", "THE RELAY", "THE SOURCE" };
         public static readonly string[] ChapterNumbers = { "CHAPTER ONE", "CHAPTER TWO", "CHAPTER THREE" };
 
+        // Saves made before v1.2.0 (development and test builds) have no format stamp. They are dropped once, so the
+        // released game always starts a first-time player at Chapter One. Settings are kept.
+        private const string FormatKey = "TSF.SaveFormat";
+        private const int Format = 2;
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        private static void CheckFormat()
+        {
+            if (PlayerPrefs.GetInt(FormatKey, 0) >= Format) return;
+            PlayerPrefs.DeleteKey(Key);
+            PlayerPrefs.DeleteKey("TSF.GameComplete");
+            PlayerPrefs.SetInt(FormatKey, Format);
+            PlayerPrefs.Save();
+        }
+
         public static int ChapterReached => Mathf.Clamp(PlayerPrefs.GetInt(Key, 0), 0, ChapterScenes.Length);
+
+        /// <summary>NEW GAME: forget every later chapter and start again at Chapter One.</summary>
+        public static void StartOver()
+        {
+            PlayerPrefs.SetInt(Key, 1);
+            PlayerPrefs.Save();
+        }
 
         public static void MarkReached(int chapter)
         {

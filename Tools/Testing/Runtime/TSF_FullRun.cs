@@ -270,7 +270,7 @@ namespace TSF.Test
             else Check(false, "Chapter 3 never loaded");
 
             Section("RESULT");
-            PlayerPrefs.SetInt(ProgressKey, Mathf.Max(_savedProgress, PlayerPrefs.GetInt(ProgressKey, 0))); PlayerPrefs.Save();
+            PlayerPrefs.SetInt(ProgressKey, _savedProgress); PlayerPrefs.Save();                         // exactly as before the run
             Note("saved chapter restored to " + PlayerPrefs.GetInt(ProgressKey, 0));
             Note($"total time {Time.realtimeSinceStartup - _t0:0} s");
             Flush();
@@ -291,7 +291,16 @@ namespace TSF.Test
             yield return new WaitForSeconds(3f);
             yield return Shot("title_menu");
             Check(TSF_Progress.ContinueChapter() == 0, "a first-time player sees no CONTINUE");
+            Check(PlayerPrefs.GetInt("TSF.SaveFormat", 0) >= 2, "the save carries the v1.2 format stamp (old saves are dropped)");
             var menu = FindAnyObjectByType<TSF_MainMenu>();
+            // with a save, NEW GAME asks before starting over
+            PlayerPrefs.SetInt(ProgressKey, 3); PlayerPrefs.Save();
+            var pageField = typeof(TSF_MainMenu).GetField("_page", Any);
+            pageField.SetValue(menu, System.Enum.Parse(pageField.FieldType, "ConfirmNew"));
+            yield return new WaitForSeconds(0.5f);
+            yield return Shot("title_start_over");
+            pageField.SetValue(menu, System.Enum.Parse(pageField.FieldType, "Main"));
+            PlayerPrefs.SetInt(ProgressKey, 0); PlayerPrefs.Save();
             System.Action start = () => Call(menu, "StartGame");
             Call(menu, "FadeThen", start);                                     // exactly what clicking NEW GAME does
             yield return WaitFor(() => !TSF_MainMenu.IsOpen, 8f, "NEW GAME");

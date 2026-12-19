@@ -12,7 +12,7 @@ listens. The creatures hunt by **sound**, so silence and timing are your main to
 | --- | --- |
 | Engine | Unity 6.6 (6000.6.0f1), Universal Render Pipeline 17.7 |
 | Platform | macOS (Apple Silicon, Metal). Windows build planned. |
-| Version | 1.2.0 |
+| Version | 1.2.1 |
 | Genre | Psychological horror, stealth, puzzle |
 
 ## The three chapters

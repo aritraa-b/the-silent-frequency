@@ -19,7 +19,7 @@ namespace TSF.Editor
         {
             PlayerSettings.companyName = "Aritra";
             PlayerSettings.productName = "THE SILENT FREQUENCY";
-            PlayerSettings.bundleVersion = "1.2.0";                       // 1.2: Chapter 3, The Source (the full game)
+            PlayerSettings.bundleVersion = "1.2.1";                       // 1.2: Chapter 3 (the full game); 1.2.1: fresh-start saves
             // collision meshes cooked at build time, not on load (186 static mesh colliders: rocks, the town's blockout)
             PlayerSettings.bakeCollisionMeshes = true;
             // the terrain's grass detail texture must stay readable for the terrain to scatter it

@@ -35,7 +35,7 @@ namespace TSF.Gameplay
         [SerializeField] private Vector3 lookAt = new Vector3(0.5f, 5.2f, -7f);
         [SerializeField] private float dollySeconds = 46f;
 
-        private enum Page { Intro, Main, Settings, Credits, Outro }
+        private enum Page { Intro, Main, Settings, Credits, Outro, ConfirmNew }
         private Page _page = Page.Main;
         private readonly TSF_PlayerFreezer _freezer = new TSF_PlayerFreezer();
         private AudioListener _menuEar, _playerEar;
@@ -226,7 +226,7 @@ namespace TSF.Gameplay
 
         private void StartGame()
         {
-            TSF_Progress.MarkReached(1);
+            TSF_Progress.StartOver();
             StopHarlowSound();                                                 // a new game is Chapter 1 again: its own sound comes back
             IsOpen = false;
             TSF_ScreenGate.HideGameUi = false;
@@ -335,6 +335,7 @@ namespace TSF.Gameplay
             float x = w * 0.075f;
 
             if (_page == Page.Main) DrawMain(x, h);
+            else if (_page == Page.ConfirmNew) DrawConfirmNew(x, h);
             else if (_page == Page.Settings) { if (TSF_MenuKit.Settings(new Rect(x, h * 0.2f, Mathf.Min(w * 0.42f, 760f), h * 0.7f))) _page = Page.Main; }
             else DrawCredits(x, h);
 
@@ -410,13 +411,31 @@ namespace TSF.Gameplay
                     FadeThen(() => SceneManager.LoadScene(TSF_Progress.ChapterScenes[cont - 1]));
                 iy += ih;
             }
-            if (TSF_MenuKit.Item(new Rect(x, iy, iw, ih), "NEW GAME")) FadeThen(StartGame); iy += ih;
+            if (TSF_MenuKit.Item(new Rect(x, iy, iw, ih), "NEW GAME")) { if (cont > 0) _page = Page.ConfirmNew; else FadeThen(StartGame); } iy += ih;
             if (TSF_MenuKit.Item(new Rect(x, iy, iw, ih), "SETTINGS")) _page = Page.Settings; iy += ih;
             if (TSF_MenuKit.Item(new Rect(x, iy, iw, ih), "CREDITS")) _page = Page.Credits; iy += ih;
             if (TSF_MenuKit.Item(new Rect(x, iy, iw, ih), "QUIT")) Quit();
 
             var foot = TSF_UIStyle.Make(TSF_UIStyle.Mono, TSF_UIStyle.Px(16), new Color(0.45f, 0.48f, 0.54f));
             GUI.Label(new Rect(x, h - TSF_UIStyle.Px(60), 1200f, TSF_UIStyle.Px(24)), "A game by Aritra   //   v" + Application.version + "   //   Headphones recommended", foot);
+        }
+
+        /// <summary>NEW GAME with a saved chapter: ask first, because it replaces the save.</summary>
+        private void DrawConfirmNew(float x, float h)
+        {
+            var head = TSF_UIStyle.Make(TSF_UIStyle.Title, TSF_UIStyle.Px(54), TSF_UIStyle.Ink);
+            var body = new GUIStyle(TSF_UIStyle.Make(TSF_UIStyle.Body ?? TSF_UIStyle.Mono, TSF_UIStyle.Px(22), TSF_UIStyle.Dim)) { wordWrap = true };
+            float y = h * 0.34f, iw = TSF_UIStyle.Px(560), ih = TSF_UIStyle.Px(54);
+            GUI.Label(new Rect(x, y, 1400f, TSF_UIStyle.Px(70)), "START OVER?", head);
+            TSF_UIStyle.Fill(new Rect(x + 4f, y + TSF_UIStyle.Px(72), TSF_UIStyle.Px(160), 2f), TSF_UIStyle.Accent);
+            int cont = TSF_Progress.ContinueChapter();
+            string saved = cont > 0 ? System.Globalization.CultureInfo.InvariantCulture.TextInfo.ToTitleCase(TSF_Progress.ChapterNumbers[cont - 1].ToLowerInvariant()) : "a later chapter";
+            GUI.Label(new Rect(x, y + TSF_UIStyle.Px(100), TSF_UIStyle.Px(620), body.CalcHeight(new GUIContent("x\nx"), TSF_UIStyle.Px(620))),
+                "A new game starts again at Chapter One. Your save at " + saved + " will be replaced.", body);
+            float iy = y + TSF_UIStyle.Px(190);
+            if (TSF_MenuKit.Item(new Rect(x, iy, iw, ih), "START OVER")) FadeThen(StartGame); iy += ih;
+            if (TSF_MenuKit.Item(new Rect(x, iy, iw, ih), "BACK") ||
+                (Event.current.type == EventType.KeyDown && Event.current.keyCode == KeyCode.Escape)) _page = Page.Main;
         }
 
         /// <summary>
