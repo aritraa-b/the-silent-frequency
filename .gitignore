@@ -47,3 +47,14 @@ crashlytics-build.properties
 
 # trailer renders (clips, rough cut, stills): large, kept on disk
 /Trailer/
+
+# ---- Adobe Mixamo characters and animations: kept on disk, never published ----
+# (Mixamo's terms don't allow sharing the raw files. Their .meta files stay tracked so the
+# downloaded files drop back in with the same Unity IDs.)
+/Assets/Art/Characters/*/Mixamo/**/*
+!/Assets/Art/Characters/*/Mixamo/**/*.meta
+!/Assets/Art/Characters/*/Mixamo/**/
+/Assets/Art/Characters/Elias/Remy*.fbx
+/Assets/Art/Characters/Elias/Textures/*
+!/Assets/Art/Characters/Elias/Textures/*.meta
+/Assets/Art/Characters/Crawler/Crawler_Idle.anim

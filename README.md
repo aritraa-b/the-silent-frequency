@@ -81,7 +81,23 @@ before cloning.
 1. Open the project in Unity 6.6 (6000.6.0f1).
 2. If you changed a builder script, rebuild its chapter first: **TSF → C2 → Build Chapter 2 Scene** or
    **TSF → C3 → Build Chapter 3 Scene**.
-3. **TSF → Build → macOS App** writes `Builds/macOS_v2/The Silent Frequency.app`.
+3. **TSF → Build → macOS App** writes `Builds/macOS_v2/The Silent Frequency.app`; **TSF → Build → Windows** writes
+   `Builds/Windows/The Silent Frequency.exe` (needs Windows Build Support in Unity Hub).
+
+### Mixamo characters are not in this repository
+
+Adobe's Mixamo terms don't allow sharing the character and animation files themselves, so they are left out. Their
+`.meta` files are included, so downloading the same files from [mixamo.com](https://www.mixamo.com) (FBX for Unity, with
+skin) and saving them under the same names puts them back in place:
+
+| Folder | Character (Mixamo name) | Files |
+| --- | --- | --- |
+| `Assets/Art/Characters/Elias/` | Remy | `Remy.fbx` and the `Remy@<animation>.fbx` clips |
+| `Assets/Art/Characters/Listener/Mixamo/` | Parasite (zombie) | `Listener@Idle/Listen/Run/Scream/Walk.fbx` |
+| `Assets/Art/Characters/Drowned/Mixamo/`, `Crawler/Mixamo/`, `Watcher/Mixamo/` | see the `.meta` file names | |
+
+Without them the project still opens and the code and scenes can be read; the characters show up missing.
+
 
 ## Credits
 
@@ -97,3 +113,9 @@ A game by **Aritra**.
 - Fonts: Anton, Anonymous Pro, Fira Sans.
 
 The wrecked-car models are licensed for non-commercial use only. This is a portfolio project.
+
+## Licence
+
+Copyright © 2026 Aritra Bera. All rights reserved. The code, scenes, story, voice scripts and original art in this
+repository are shared so they can be read as a portfolio, not reused: see [LICENSE.md](LICENSE.md). Third-party assets
+keep their own licences, listed above. To report a security problem, see [SECURITY.md](SECURITY.md).
