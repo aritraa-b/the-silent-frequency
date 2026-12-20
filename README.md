@@ -8,12 +8,13 @@ listens. The creatures hunt by **sound**, so silence and timing are your main to
 
 [![Watch the trailer](Docs/Screenshots/01_station.jpg)](https://youtu.be/2Mow9B_2quY)
 
-**[▶ Watch the trailer on YouTube](https://youtu.be/2Mow9B_2quY)** (95 seconds)
+**[▶ Watch the trailer on YouTube](https://youtu.be/2Mow9B_2quY)** (95 seconds) · **[Play it on itch.io](https://ariitra.itch.io/the-silent-frequency)**
 
 ## Download and play
 
-**[Download the latest release](https://github.com/aritraa-b/the-silent-frequency/releases/latest)**: open the page and,
-under **Assets**, pick the zip for your computer.
+Get it from **[itch.io](https://ariitra.itch.io/the-silent-frequency)** or from the
+**[latest GitHub release](https://github.com/aritraa-b/the-silent-frequency/releases/latest)** (under **Assets**). Pick the
+zip for your computer.
 
 | File | For |
 | --- | --- |
