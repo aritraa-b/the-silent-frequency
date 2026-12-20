@@ -6,7 +6,9 @@ You play Elias Ward, a county radio technician. A voice on the night line callin
 radio stations that went silent and then started broadcasting again. Every repair opens a door for something that
 listens. The creatures hunt by **sound**, so silence and timing are your main tools.
 
-![Station Nine](Docs/Screenshots/01_station.jpg)
+[![Watch the trailer](Docs/Screenshots/01_station.jpg)](https://youtu.be/2Mow9B_2quY)
+
+**[▶ Watch the trailer on YouTube](https://youtu.be/2Mow9B_2quY)** (95 seconds)
 
 ## Download and play
 
