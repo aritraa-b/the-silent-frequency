@@ -8,6 +8,20 @@ listens. The creatures hunt by **sound**, so silence and timing are your main to
 
 ![Station Nine](Docs/Screenshots/01_station.jpg)
 
+## Download and play
+
+**[Download the latest release](https://github.com/aritraa-b/the-silent-frequency/releases/latest)**: open the page and,
+under **Assets**, pick the zip for your computer.
+
+| File | For |
+| --- | --- |
+| `TheSilentFrequency_v1.2.1_Windows.zip` | Windows 10 / 11, 64-bit, DirectX 11 or 12 |
+| `TheSilentFrequency_v1.2.1_macOS.zip` | Mac with Apple Silicon (M1 or later), macOS 12 or newer |
+
+Unzip it and open the game. The first time, Windows may say "Windows protected your PC": click **More info → Run
+anyway**. On a Mac, click **Done** on the warning, then **System Settings → Privacy & Security → Open Anyway**. The
+builds aren't signed, so this is needed once. Headphones recommended.
+
 | | |
 | --- | --- |
 | Engine | Unity 6.6 (6000.6.0f1), Universal Render Pipeline 17.7 |
@@ -45,7 +59,7 @@ door during the gusts, restore power in the bunker, and transmit the one thing t
 
 ## What's inside
 
-- **Sound-based AI.** Every footstep, switch, splash and radio hiss is a sound event with a loudness and a radius
+- **Creatures that hunt by sound.** Every footstep, switch, splash and radio hiss is a sound event with a loudness and a radius
   (`TSF_SoundEventBus`). Each creature hears, investigates and hunts in its own way. Weather hides you: downpours in
   Chapter 2, wind gusts in Chapter 3.
 - **Five creature types** on NavMesh agents: the Listener (`TSF_ListenerBrain`), and on a shared base class
@@ -60,8 +74,9 @@ door during the gusts, restore power in the bunker, and transmit the one thing t
   generated from the buildings' walls, and a brightness setting on top.
 - **Voice and story:** 126 radio-processed voice lines with subtitles, crew tapes and notes, a journal, and a hidden
   ending.
-- **Automated playtests** (in a separate test copy of the project): a scripted player runs each chapter from start to
-  credits in a real build, checks objectives, NavMesh routes and creature behaviour, and saves screenshots.
+- **Automated playtests** (`Tools/Testing/`): a scripted player plays the whole game in a real build, from the title
+  screen through all three chapters to the credits, with real key presses. It checks objectives, NavMesh routes and
+  creature behaviour, and saves screenshots (80 checks, about 8 minutes).
 
 ## Project layout
 
@@ -71,7 +86,8 @@ door during the gusts, restore power in the bunker, and transmit the one thing t
 | `Assets/Editor/` | Scene builders (`TSF_C2_*`, `TSF_C3_*`), build menu and tools |
 | `Assets/Scenes/` | `TSF_U3a_RadioTest` (main menu and Chapter 1), `TSF_Ch2_Relay`, `TSF_Ch3_Source` |
 | `Assets/Art/`, `Assets/Audio/` | Models, textures, characters, sounds and voice lines |
-| `BlenderProject/` | Blender source files for the blockouts |
+| `BlenderProject/` | Blender source files: chapter blockouts, environment, props, first-person arms |
+| `Tools/Testing/` | The automated playtest scripts |
 
 Large binary files (art, audio, NavMesh bakes, the generated scenes) are stored with **Git LFS**: run `git lfs install`
 before cloning.
